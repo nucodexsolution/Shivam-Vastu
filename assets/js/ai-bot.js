@@ -66,9 +66,8 @@
 
   // Render Widget Shell
   root.innerHTML =
-    '<button type="button" class="sv-bot__launcher" data-bot-open aria-label="Open Shivam Vastu Assistant">' +
-      '<img class="sv-bot__launcher-avatar" src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu Assistant" width="38" height="38">' +
-      '<span>Ask Shivam Vastu</span>' +
+    '<button type="button" class="sv-bot__launcher" data-bot-open aria-label="Open Shivam Vastu AI Assistant" title="Ask Shivam Vastu AI">' +
+      '<img class="sv-bot__launcher-avatar" src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu AI Assistant" width="44" height="44">' +
       '<span class="sv-bot__dot" aria-hidden="true"></span>' +
     '</button>' +
     '<section class="sv-bot__panel" role="dialog" aria-label="Shivam Vastu Enquiry Assistant" aria-modal="false">' +

@@ -59,7 +59,7 @@ Write-TextUtf8 "assets\js\site-config.js" $runtimeJs
 
 # Inline SVG Icons (explicit width/height prevents oversized rendering before/without CSS)
 $IconPhone = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg>'
-$IconWhatsApp = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>'
+$IconWhatsApp = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.07c-.24.67-1.41 1.29-1.94 1.36-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.8-4.2-4.95-4.39-.14-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.02 1.27 2.31 1.42.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.36z"/></svg>'
 $IconChevron = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>'
 $IconMenu = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>'
 $IconClose = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
@@ -290,10 +290,8 @@ function Build-Footer($waMessage) {
     </div>
   </footer>
 
-  <a class="floating-wa" href="$(Escape-Attr $waHref)" data-wa-message="$(Escape-Attr $waMessage)" target="_blank" rel="noopener noreferrer" aria-label="Chat with Shivam Vastu on WhatsApp">
+  <a class="floating-wa" href="$(Escape-Attr $waHref)" data-wa-message="$(Escape-Attr $waMessage)" target="_blank" rel="noopener noreferrer" aria-label="Chat with Shivam Vastu on WhatsApp" title="WhatsApp Shivam Vastu">
     $IconWhatsApp
-    <span>WhatsApp</span>
-    <span class="floating-wa__pulse" aria-hidden="true"></span>
   </a>
 
   <div id="sv-ai-bot" class="sv-bot"></div>
@@ -385,11 +383,11 @@ function Render-Page($routePath, $title, $description, $bodyHtml, $extraJsonLd, 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/main.css">
-  <link rel="stylesheet" href="/assets/css/motion.css">
-  <link rel="stylesheet" href="/assets/css/widgets.css">
-  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=3">
+  <link rel="stylesheet" href="/assets/css/main.css?v=3">
+  <link rel="stylesheet" href="/assets/css/motion.css?v=3">
+  <link rel="stylesheet" href="/assets/css/widgets.css?v=3">
+  <link rel="stylesheet" href="/assets/css/responsive.css?v=3">
 
   <script type="application/ld+json">$localSchema</script>$extraLdTag
 </head>
@@ -399,9 +397,9 @@ $(Build-Header $routePath)
 $bodyHtml
   </main>
 $(Build-Footer $wa)
-  <script src="/assets/js/site-config.js" defer></script>
-  <script src="/assets/js/main.js" defer></script>
-  <script src="/assets/js/ai-bot.js" defer></script>
+  <script src="/assets/js/site-config.js?v=3" defer></script>
+  <script src="/assets/js/main.js?v=3" defer></script>
+  <script src="/assets/js/ai-bot.js?v=3" defer></script>
 </body>
 </html>
 "@

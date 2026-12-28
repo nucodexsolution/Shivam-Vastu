@@ -5,24 +5,23 @@
      Mobile  (<1024px):  Bottom dock handles Call/WA, AI Bot floats above dock
    ========================================================================== */
 
-/* Floating WhatsApp Button (Bottom-Right Corner — Mobile, Tablet & Desktop) */
+/* Floating WhatsApp Icon Button (Bottom-Right — Mobile, Tablet & Desktop) */
 .floating-wa {
   position: fixed;
   right: 16px;
   bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-  z-index: 1080;
-  display: inline-flex;
+  z-index: 1095;
+  display: inline-flex !important;
   align-items: center;
-  gap: 8px;
-  min-height: 48px;
-  padding: 0 16px 0 14px;
-  border-radius: 999px;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border-radius: 50%;
   background: var(--sv-whatsapp);
   color: #FFFFFF;
   border: 1.5px solid var(--sv-gold-400);
-  box-shadow: 0 12px 28px rgba(22, 84, 55, 0.36);
-  font-size: 0.88rem;
-  font-weight: 600;
+  box-shadow: 0 10px 26px rgba(22, 84, 55, 0.40);
   transition: transform var(--duration-fast) var(--ease-calm),
               box-shadow var(--duration-fast) var(--ease-calm),
               background-color var(--duration-fast) var(--ease-calm);
@@ -30,45 +29,52 @@
 
 .floating-wa:hover {
   background: var(--sv-whatsapp-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 16px 34px rgba(22, 84, 55, 0.44);
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 14px 32px rgba(22, 84, 55, 0.48);
 }
 
 .floating-wa svg {
-  width: 21px;
-  height: 21px;
+  width: 26px;
+  height: 26px;
   flex-shrink: 0;
 }
 
+.floating-wa span,
 .floating-wa__pulse {
-  width: 8px;
-  height: 8px;
+  display: none;
+}
+
+.floating-wa::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
-  background: #A8F0C6;
-  flex-shrink: 0;
+  background: #6BF2A6;
+  border: 1.5px solid var(--sv-whatsapp-dark);
 }
 
 @media (min-width: 1024px) {
   .floating-wa {
     right: 24px;
     bottom: 24px;
-    min-height: 54px;
-    padding: 0 20px 0 16px;
-    gap: 10px;
-    font-size: 0.92rem;
+    width: 56px;
+    height: 56px;
   }
   .floating-wa svg {
-    width: 24px;
-    height: 24px;
+    width: 28px;
+    height: 28px;
   }
 }
 
-/* AI Assistant Widget Container (Stacked cleanly OVER Floating WhatsApp, right side) */
+/* AI Assistant Widget Container (Icon-Only Circle Stacked Directly Over WhatsApp) */
 .sv-bot {
   position: fixed;
   right: 16px;
-  bottom: calc(76px + env(safe-area-inset-bottom, 0px));
-  z-index: 1090;
+  bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+  z-index: 1096;
   font-family: var(--font-sans);
   display: flex;
   flex-direction: column;
@@ -78,48 +84,66 @@
 @media (min-width: 1024px) {
   .sv-bot {
     right: 24px;
-    bottom: 92px; /* Directly above the 54px Floating WhatsApp pill at bottom: 24px */
+    bottom: 94px;
   }
 }
 
-/* Launcher Pill */
+/* Icon-Only Circular AI Bot Launcher */
 .sv-bot__launcher {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  min-height: 52px;
-  padding: 6px 18px 6px 8px;
-  border-radius: 999px;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border-radius: 50%;
   background: linear-gradient(135deg, #5C151A 0%, #7A1E24 100%);
   color: var(--sv-cream-50);
   border: 1.5px solid var(--sv-gold-500);
-  box-shadow: 0 12px 30px rgba(59, 16, 18, 0.34);
+  box-shadow: 0 10px 26px rgba(59, 16, 18, 0.38);
   cursor: pointer;
-  font-size: 0.9rem;
-  font-weight: 600;
   transition: transform var(--duration-fast) var(--ease-calm),
               box-shadow var(--duration-fast) var(--ease-calm);
 }
 
 .sv-bot__launcher:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 16px 36px rgba(59, 16, 18, 0.44);
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 14px 32px rgba(59, 16, 18, 0.48);
 }
 
 .sv-bot__launcher-avatar {
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   object-fit: cover;
-  border: 1px solid var(--sv-gold-400);
   background: var(--sv-maroon-600);
 }
 
+.sv-bot__launcher > span:not(.sv-bot__dot) {
+  display: none;
+}
+
 .sv-bot__dot {
-  width: 8px;
-  height: 8px;
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background: var(--sv-gold-200);
+  border: 1.5px solid var(--sv-maroon-900);
+}
+
+@media (min-width: 1024px) {
+  .sv-bot__launcher {
+    width: 56px;
+    height: 56px;
+  }
+  .sv-bot__launcher-avatar {
+    width: 48px;
+    height: 48px;
+  }
 }
 
 /* Chat Panel */

@@ -147,30 +147,29 @@ textarea {
     font-size: 1.2rem;
   }
 
-  /* Floating WhatsApp + AI Bot stacked cleanly in bottom-right on mobile */
+  /* Icon-only Floating WhatsApp + AI Bot stacked cleanly in bottom-right on mobile */
   .floating-wa {
-    right: 12px;
-    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-    min-height: 46px;
-    padding: 0 15px 0 13px;
-    font-size: 0.85rem;
+    right: 14px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    width: 50px;
+    height: 50px;
+    padding: 0;
   }
 
   .sv-bot {
-    right: 12px;
-    bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+    right: 14px;
+    bottom: calc(78px + env(safe-area-inset-bottom, 0px));
   }
 
   .sv-bot__launcher {
-    min-height: 46px;
-    padding: 4px 14px 4px 6px;
-    font-size: 0.84rem;
-    gap: 8px;
+    width: 50px;
+    height: 50px;
+    padding: 0;
   }
 
   .sv-bot__launcher-avatar {
-    width: 34px;
-    height: 34px;
+    width: 42px;
+    height: 42px;
   }
 
   .sv-bot__panel {
