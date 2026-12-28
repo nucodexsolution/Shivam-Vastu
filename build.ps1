@@ -1,4 +1,4 @@
-<#
+﻿<#
   Shivam Vastu (शिवम् वास्तु) — Zero-Dependency Static Site Generator
   Reads config/site-config.json, config/cities.json, and config/content.json
   and generates all clean-URL HTML pages, assets/js/site-config.js,
@@ -297,11 +297,6 @@ function Build-Footer($waMessage) {
   </a>
 
   <div id="sv-ai-bot" class="sv-bot"></div>
-
-  <div class="mobile-dock" aria-label="Quick contact actions">
-    <a class="mobile-dock__call" href="tel:$(Escape-Attr $cfg.contact.phoneHref)">$IconPhone<span>Call Now</span></a>
-    <a class="mobile-dock__wa" href="$(Escape-Attr $waHref)" data-wa-message="$(Escape-Attr $waMessage)" target="_blank" rel="noopener noreferrer">$IconWhatsApp<span>WhatsApp</span></a>
-  </div>
 "@
 }
 

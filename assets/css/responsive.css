@@ -147,10 +147,18 @@ textarea {
     font-size: 1.2rem;
   }
 
-  /* Ensure AI Bot stays neatly inside small screens above fixed 64px mobile dock */
+  /* Floating WhatsApp + AI Bot stacked cleanly in bottom-right on mobile */
+  .floating-wa {
+    right: 12px;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    min-height: 46px;
+    padding: 0 15px 0 13px;
+    font-size: 0.85rem;
+  }
+
   .sv-bot {
     right: 12px;
-    bottom: calc(var(--mobile-dock-height) + env(safe-area-inset-bottom, 0px) + 14px);
+    bottom: calc(72px + env(safe-area-inset-bottom, 0px));
   }
 
   .sv-bot__launcher {
@@ -165,28 +173,13 @@ textarea {
     height: 34px;
   }
 
-  .mobile-dock {
-    box-shadow: 0 -6px 20px rgba(32, 8, 10, 0.28);
-  }
-
-  .mobile-dock a {
-    height: var(--mobile-dock-height);
-    min-height: var(--mobile-dock-height);
-    font-size: 0.9rem;
-  }
-
-  .mobile-dock a svg {
-    width: 19px;
-    height: 19px;
+  .sv-bot__panel {
+    width: calc(100vw - 24px);
+    height: min(500px, calc(100svh - var(--header-height) - 96px));
   }
 
   body {
-    padding-bottom: calc(var(--mobile-dock-height) + env(safe-area-inset-bottom, 0px) + 64px);
-  }
-
-  .sv-bot__panel {
-    width: calc(100vw - 24px);
-    height: min(500px, calc(100svh - var(--header-height) - var(--mobile-dock-height) - 34px));
+    padding-bottom: 0;
   }
 
   .footer-bottom {

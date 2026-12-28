@@ -5,23 +5,23 @@
      Mobile  (<1024px):  Bottom dock handles Call/WA, AI Bot floats above dock
    ========================================================================== */
 
-/* Floating WhatsApp Button (Bottom-Right Corner, Desktop) */
+/* Floating WhatsApp Button (Bottom-Right Corner — Mobile, Tablet & Desktop) */
 .floating-wa {
   position: fixed;
-  right: 24px;
-  bottom: 24px;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   z-index: 1080;
-  display: none;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
-  min-height: 54px;
-  padding: 0 20px 0 16px;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 16px 0 14px;
   border-radius: 999px;
   background: var(--sv-whatsapp);
   color: #FFFFFF;
   border: 1.5px solid var(--sv-gold-400);
   box-shadow: 0 12px 28px rgba(22, 84, 55, 0.36);
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-weight: 600;
   transition: transform var(--duration-fast) var(--ease-calm),
               box-shadow var(--duration-fast) var(--ease-calm),
@@ -35,8 +35,8 @@
 }
 
 .floating-wa svg {
-  width: 24px;
-  height: 24px;
+  width: 21px;
+  height: 21px;
   flex-shrink: 0;
 }
 
@@ -50,7 +50,16 @@
 
 @media (min-width: 1024px) {
   .floating-wa {
-    display: inline-flex;
+    right: 24px;
+    bottom: 24px;
+    min-height: 54px;
+    padding: 0 20px 0 16px;
+    gap: 10px;
+    font-size: 0.92rem;
+  }
+  .floating-wa svg {
+    width: 24px;
+    height: 24px;
   }
 }
 
@@ -58,7 +67,7 @@
 .sv-bot {
   position: fixed;
   right: 16px;
-  bottom: calc(var(--mobile-dock-height) + env(safe-area-inset-bottom, 0px) + 14px);
+  bottom: calc(76px + env(safe-area-inset-bottom, 0px));
   z-index: 1090;
   font-family: var(--font-sans);
   display: flex;
