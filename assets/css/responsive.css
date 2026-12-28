@@ -79,10 +79,13 @@ textarea {
 
   .hero .eyebrow--left {
     justify-content: center;
+    text-align: center;
+    max-width: 92%;
   }
 
+  .hero .eyebrow--left::before,
   .hero .eyebrow--left::after {
-    display: inline-block;
+    display: none;
   }
 
   .hero__lead {
@@ -144,16 +147,41 @@ textarea {
     font-size: 1.2rem;
   }
 
-  /* Ensure AI Bot stays neatly inside small screens above mobile dock */
+  /* Ensure AI Bot stays neatly inside small screens above fixed 64px mobile dock */
   .sv-bot {
     right: 12px;
-    bottom: calc(var(--mobile-dock-height) + env(safe-area-inset-bottom, 0px) + 12px);
+    bottom: calc(var(--mobile-dock-height) + env(safe-area-inset-bottom, 0px) + 14px);
   }
 
   .sv-bot__launcher {
-    min-height: 48px;
-    padding: 5px 14px 5px 6px;
+    min-height: 46px;
+    padding: 4px 14px 4px 6px;
     font-size: 0.84rem;
+    gap: 8px;
+  }
+
+  .sv-bot__launcher-avatar {
+    width: 34px;
+    height: 34px;
+  }
+
+  .mobile-dock {
+    box-shadow: 0 -6px 20px rgba(32, 8, 10, 0.28);
+  }
+
+  .mobile-dock a {
+    height: var(--mobile-dock-height);
+    min-height: var(--mobile-dock-height);
+    font-size: 0.9rem;
+  }
+
+  .mobile-dock a svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  body {
+    padding-bottom: calc(var(--mobile-dock-height) + env(safe-area-inset-bottom, 0px) + 64px);
   }
 
   .sv-bot__panel {
@@ -193,10 +221,13 @@ textarea {
 
   .hero .eyebrow--left {
     justify-content: center;
+    text-align: center;
+    max-width: 92%;
   }
 
+  .hero .eyebrow--left::before,
   .hero .eyebrow--left::after {
-    display: inline-block;
+    display: none;
   }
 
   .hero__lead {

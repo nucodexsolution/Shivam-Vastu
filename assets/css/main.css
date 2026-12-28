@@ -776,12 +776,32 @@ p:last-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-3);
   padding: 0.85rem 0;
   font-size: 1rem;
   font-weight: 500;
   color: var(--sv-cream-50);
   cursor: pointer;
   list-style: none;
+  white-space: nowrap;
+}
+
+.mobile-nav summary svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--sv-gold-200);
+  transition: transform var(--duration-fast) var(--ease-calm);
+}
+
+.mobile-nav details[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+.menu-toggle svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
 }
 
 .mobile-nav summary::-webkit-details-marker {
@@ -828,10 +848,20 @@ p:last-child {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
+  gap: 8px;
+  height: var(--mobile-dock-height);
   min-height: var(--mobile-dock-height);
+  padding-inline: 12px;
   font-size: 0.92rem;
   font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.mobile-dock a svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
 }
 
 .mobile-dock__call {
