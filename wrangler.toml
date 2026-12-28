@@ -1,0 +1,19 @@
+# Cloudflare Pages + D1 Configuration for Shivam Vastu
+# 1. Create database:   npx wrangler d1 create shivam-vastu-db
+# 2. Replace database_id below with the ID returned by Wrangler.
+# 3. Run schema:        npx wrangler d1 execute shivam-vastu-db --remote --file=./db/schema.sql
+# 4. Set secrets in Cloudflare Dashboard -> Pages -> Settings -> Environment Variables:
+#      NVIDIA_API_KEY   = nvapi-...   (Secret — NEVER commit to Git or put in frontend JS!)
+#      ADMIN_USERNAME   = admin
+#      ADMIN_PASSWORD   = <strong password>  (Secret)
+#      SESSION_SECRET   = <64-char random hex> (Secret)
+#      NVIDIA_MODEL     = qwen/qwen4-35b-a3b (optional override)
+
+name = "shivam-vastu"
+pages_build_output_dir = "."
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shivam-vastu-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

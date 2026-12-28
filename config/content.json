@@ -1,0 +1,517 @@
+{
+  "vastuServices": [
+    {
+      "slug": "residential-vastu",
+      "title": "Residential Vastu",
+      "titleHindi": "आवासीय वास्तु",
+      "shortDesc": "Balanced home layouts for apartments, duplexes, and independent bungalows grounded in daylight, airflow, and directional harmony.",
+      "metaTitle": "Residential Vastu Consultant | Home Vastu Planning Services | Shivam Vastu",
+      "metaDescription": "Calm, practical residential Vastu planning services for flats, villas, and independent homes by a B.Arch architect and Vastu consultant. Book a consultation.",
+      "targetKeyword": "vastu planning services",
+      "image": "/assets/images/service-vastu.jpg",
+      "imageAlt": "Brushed brass Vastu compass resting on a warm cream residential floor plan",
+      "intro": "A thoughtfully aligned home feels calm the moment you walk in. Our residential Vastu consultancy evaluates orientation, daylight, ventilation, room zoning, and family routines — translating classical Shastra principles into clear, liveable plans.",
+      "deliverables": [
+        "Accurate directional & North-degree mapping on your scaled plan",
+        "Room-by-room evaluation (entrance, kitchen, bedrooms, pooja, toilets, staircase)",
+        "Practical zoning recommendations aligned with modern family life",
+        "Written PDF report with annotated plan markup and follow-up review"
+      ],
+      "idealFor": ["New home buyers evaluating a flat before purchase", "Families renovating or remodeling an existing residence", "Independent house owners finalizing interiors"],
+      "faqs": [
+        {"q": "Do I have to break walls to follow residential Vastu?", "a": "Rarely. For existing homes, we prioritize practical layout adjustments, lighting, color balance, and non-demolition remedies before ever suggesting structural changes."},
+        {"q": "What drawings do I need to share?", "a": "A legible floor plan (PDF, CAD, or clear top-down photo) marked with accurate compass North is ideal. We also guide you on verifying North if you are unsure."}
+      ]
+    },
+    {
+      "slug": "commercial-vastu",
+      "title": "Commercial Vastu",
+      "titleHindi": "व्यावसायिक वास्तु",
+      "shortDesc": "Purposeful Vastu planning for offices, retail showrooms, clinics, and hospitality spaces that support clarity and steady operations.",
+      "metaTitle": "Commercial Vastu Consultant for Offices & Showrooms | Shivam Vastu",
+      "metaDescription": "Practical commercial Vastu consultancy for offices, retail stores, clinics, and hotels. Enhance spatial flow, reception welcome, and team focus without clutter.",
+      "targetKeyword": "best vastu consultant for commercial property",
+      "image": "/assets/images/project-commercial.jpg",
+      "imageAlt": "Calm modern boutique office reception with fluted teak desk and arched travertine wall",
+      "intro": "Commercial spaces shape how teams collaborate and how clients trust your brand within the first ten seconds. We align reception geometry, leadership cabins, cashier/finance zones, client seating, and circulation pathways with both Vastu clarity and ergonomic workflow.",
+      "deliverables": [
+        "Entrance, reception, and visitor arrival flow audit",
+        "Leadership cabin, accounts/finance, sales, and conference zoning",
+        "Display, signage, and lighting orientation guidance",
+        "Actionable phased implementation notes that avoid business downtime"
+      ],
+      "idealFor": ["Corporate offices & studios", "Retail showrooms & jewellery/boutique stores", "Clinics, wellness centers & boutique hotels"],
+      "faqs": [
+        {"q": "Can commercial Vastu be applied to leased offices?", "a": "Yes. Leased spaces rely on non-structural zoning, seating orientation, lighting, and material harmony — requiring zero civil demolition."}
+      ]
+    },
+    {
+      "slug": "industrial-factory-vastu",
+      "title": "Industrial & Factory Vastu",
+      "titleHindi": "औद्योगिक वास्तु",
+      "shortDesc": "Structured directional planning for manufacturing units, warehouses, machinery lines, utilities, and dispatch logistics.",
+      "metaTitle": "Industrial & Factory Vastu Consultant | Plant Layout Planning | Shivam Vastu",
+      "metaDescription": "Vastu planning services for factories, warehouses, and industrial plants combining directional zoning with B.Arch site circulation and logistics efficiency.",
+      "targetKeyword": "industrial vastu consultant",
+      "image": "/assets/images/service-combined.svg",
+      "imageAlt": "Architect studio desk showing Vastu zoning grid aligned over CAD layout",
+      "intro": "In an industrial campus, Vastu and logistics reinforce each other: smooth raw-material intake, logical production flow, safely positioned heavy utilities, and unobstructed dispatch bays reduce friction and support operational steadiness.",
+      "deliverables": [
+        "Master-site zoning for gate, security, admin block, and production shed",
+        "Placement guidance for transformers, boilers, DG sets, water tanks, and ETP",
+        "Raw material storage, assembly sequence, and finished-goods dispatch flow",
+        "Coordinated plan feedback alongside your structural or MEP engineer"
+      ],
+      "idealFor": ["Greenfield factories & industrial sheds", "Warehouses & logistics hubs", "Existing plant expansions & office blocks"],
+      "faqs": [
+        {"q": "Do you coordinate with industrial MEP and structural teams?", "a": "Yes. Because Shivam Vastu is led by a B.Arch practitioner, we communicate directly in CAD layouts and respect fire, safety, and statutory setback rules."}
+      ]
+    },
+    {
+      "slug": "plot-site-analysis",
+      "title": "Plot & Site Analysis",
+      "titleHindi": "भूखंड एवं स्थल विश्लेषण",
+      "shortDesc": "Pre-purchase evaluation of shape, road approach, slope, surroundings, and buildable potential before you invest.",
+      "metaTitle": "Plot & Site Analysis Vastu Consultant Before Buying Land | Shivam Vastu",
+      "metaDescription": "Pre-purchase plot and site analysis combining Vastu Shastra evaluation with B.Arch feasibility, setbacks, road orientation, and solar daylight assessment.",
+      "targetKeyword": "vastu plot analysis",
+      "image": "/assets/images/project-villa.jpg",
+      "imageAlt": "Sunlit Indian courtyard villa illustrating thoughtful site orientation and symmetry",
+      "intro": "Buying land is one of the largest decisions you will make. Evaluating a plot before signing combines Vastu factors (shape, orientation, road approach, slope, surrounding context) with architectural feasibility (sun path, drainage, setback rules, and usable floor area).",
+      "deliverables": [
+        "Side-by-side comparison if you are shortlisting 2–3 plots",
+        "Orientation, approach-road, corner-cut, and slope assessment",
+        "Surrounding context review (open spaces, water bodies, taller structures)",
+        "Preliminary architectural buildability & massing recommendation"
+      ],
+      "idealFor": ["Homeowners purchasing a residential plot", "Developers evaluating corner or irregular parcels", "Industrialists selecting campus land"],
+      "faqs": [
+        {"q": "Should I consult before finalizing the plot?", "a": "Yes — pre-purchase assessment lets you choose the cleanest plot and avoid costly corrective planning later."}
+      ]
+    },
+    {
+      "slug": "existing-property-remedies",
+      "title": "Existing Property Remedies",
+      "titleHindi": "बिना तोड़-फोड़ वास्तु उपाय",
+      "shortDesc": "Thoughtful, practical Vastu remedies without demolition — using layout shifts, color, light, and material balance.",
+      "metaTitle": "Vastu Remedies Without Demolition | Existing Home & Office | Shivam Vastu",
+      "metaDescription": "Effective, calm Vastu remedies without demolition for existing flats, homes, and offices. Architectural balance through lighting, color, zoning, and practical adjustments.",
+      "targetKeyword": "vastu remedies without demolition",
+      "image": "/assets/images/project-interior.jpg",
+      "imageAlt": "Serene cream living room with arched niche and balanced natural lighting",
+      "intro": "Most completed homes and leased apartments cannot undergo structural demolition — and rarely need to. We diagnose real spatial imbalances and prescribe calm, dignified, non-demolition adjustments rooted in proportion, material palette, illumination, and functional zoning.",
+      "deliverables": [
+        "Root-cause zone diagnostic mapped to your existing floor plan",
+        "Zero-demolition adjustment plan prioritized by impact and ease",
+        "Curated color, lighting temperature, metal/wood material, and placement notes",
+        "Optional follow-up review once adjustments are in place"
+      ],
+      "idealFor": ["Ready-to-move apartments and builder floors", "Completed residences experiencing discomfort or imbalance", "Rented offices, shops, and clinics"],
+      "faqs": [
+        {"q": "Do you sell expensive yantras or superstitious items?", "a": "No. Our approach is grounded in integrity — we focus on architecture, proportion, light, color, and functional alignment rather than fear-based products."}
+      ]
+    },
+    {
+      "slug": "online-vastu-consultation",
+      "title": "Online Vastu Consultation",
+      "titleHindi": "ऑनलाइन वास्तु परामर्श",
+      "shortDesc": "Structured remote Vastu reviews via video call and annotated digital drawings for clients across India and worldwide.",
+      "metaTitle": "Vastu Shastra Consultant Online | Worldwide Video Review | Shivam Vastu",
+      "metaDescription": "Book an online Vastu Shastra consultation with annotated CAD/PDF plan markups and a live video walkthrough — serving India, UAE, UK, USA, and beyond.",
+      "targetKeyword": "vastu shastra consultant online",
+      "image": "/assets/images/service-vastu.jpg",
+      "imageAlt": "Minimalist brass compass prepared on a clean floor plan for remote Vastu consultation",
+      "intro": "Good Vastu counsel should not be limited by geography. Our structured online consultation mirrors an in-person audit: you submit your floor plan and compass reading, we analyze every zone on CAD, deliver an annotated PDF dossier, and walk you through every detail on a recorded video session.",
+      "deliverables": [
+        "Simple step-by-step guide to verify your property's accurate magnetic/true North",
+        "Annotated digital floor plan with directional grid overlay",
+        "60-minute live video walkthrough (Zoom / Google Meet / WhatsApp Video)",
+        "Follow-up Q&A support for your contractor or interior team"
+      ],
+      "idealFor": ["NRI homeowners & global clients", "Clients outside Nashik wanting studio-grade precision", "Quick pre-purchase flat & floor-plan validations"],
+      "faqs": [
+        {"q": "How accurate is an online Vastu consultation?", "a": "When supported by a clear floor plan, Google Earth orientation check, and walkthrough photos/video, remote analysis achieves the same technical precision as a site visit."}
+      ]
+    }
+  ],
+  "architectureServices": [
+    {
+      "slug": "residential-architecture",
+      "title": "Residential Architecture",
+      "titleHindi": "आवासीय वास्तुकला",
+      "shortDesc": "Complete B.Arch design from concept sketches to working drawings for bespoke villas, duplexes, and family residences.",
+      "metaTitle": "Residential Architecture Services | Custom Homes by B.Arch | Shivam Vastu",
+      "metaDescription": "Bespoke residential architecture services by a B.Arch architect. Thoughtful daylight, passive cooling, structural clarity, and timeless Indian-modern elevations.",
+      "targetKeyword": "residential architect India",
+      "image": "/assets/images/service-architecture.jpg",
+      "imageAlt": "Modern Indian luxury residence exterior with cream stone volumes and arched jali screens at dusk",
+      "intro": "A great home ages gracefully, stays cool in summer, draws light deep into every room, and reflects the quiet dignity of its inhabitants. From initial site study through GFC working drawings, we orchestrate every line with discipline.",
+      "deliverables": [
+        "Site analysis, sun-path study, and spatial programming brief",
+        "Concept floor plans, 3D massing & facade studies",
+        "Municipal submission coordination support",
+        "Detailed Good-for-Construction (GFC) architectural drawing set"
+      ],
+      "idealFor": ["Independent plots (150 sq.yd. to multi-acre estates)", "Multi-generational joint family residences", "Holiday homes and courtyard villas"],
+      "faqs": [
+        {"q": "Do you also provide structural and MEP coordination?", "a": "Yes, we prepare coordinated architectural drawings and work seamlessly alongside licensed structural, electrical, and plumbing engineers."}
+      ]
+    },
+    {
+      "slug": "vastu-compliant-house-design",
+      "title": "Vastu-Compliant House Design",
+      "titleHindi": "वास्तु-अनुरूप गृह डिज़ाइन",
+      "shortDesc": "Our signature service: ground-up B.Arch residences engineered from Day One for seamless Vastu alignment and modern elegance.",
+      "metaTitle": "Vastu Compliant House Design | Architect for Vastu Home | Shivam Vastu",
+      "metaDescription": "Get a Vastu compliant house design crafted by a B.Arch architect and Vastu consultant. Zero awkward compromises — clean circulation, daylight, and Shastra harmony.",
+      "targetKeyword": "vastu compliant house design",
+      "image": "/assets/images/service-combined.svg",
+      "imageAlt": "Layered Vastu zoning vellum over architectural floor plan with brass ruler and material swatches",
+      "intro": "When Vastu is bolted on after a floor plan is drawn, compromises appear — cramped stairs, dark bathrooms, forced entrances. Designing Vastu and architecture simultaneously from Day One produces homes where every corridor, courtyard, and elevation feels effortless.",
+      "deliverables": [
+        "Integrated Vastu Purusha Mandala + B.Arch zoning from sketch stage",
+        "Balanced natural ventilation, daylight wells, and thermal comfort",
+        "Harmonious exterior elevation, compound wall, and entrance gate design",
+        "Complete working drawings ready for tender and site execution"
+      ],
+      "idealFor": ["Families building a dream home from scratch", "Plots with challenging facing or odd geometry", "Clients wanting zero friction between architect and Vastu advisor"],
+      "faqs": [
+        {"q": "Will a Vastu-compliant home look old-fashioned?", "a": "Not at all. Vastu governs orientation, proportion, and elemental balance — your home's facade and interiors can be serene modern-Indian, minimalist contemporary, or classic heritage."}
+      ]
+    },
+    {
+      "slug": "interior-design",
+      "title": "Interior Design",
+      "titleHindi": "इंटीरियर डिज़ाइन",
+      "shortDesc": "Calm, tactile interiors anchored in natural materials, warm cream palettes, crafted timber, thoughtful lighting, and Vastu balance.",
+      "metaTitle": "Interior Design Services | Warm Modern & Vastu-Aligned | Shivam Vastu",
+      "metaDescription": "Refined residential and commercial interior design blending warm natural materials, custom carpentry, calm lighting, and Vastu spatial harmony.",
+      "targetKeyword": "vastu interior design",
+      "image": "/assets/images/project-interior.jpg",
+      "imageAlt": "Refined cream limewash living room interior with arched alcove and solid teak furniture",
+      "intro": "Interiors are where architecture becomes tactile every day. We craft restrained, enduring environments — avoiding fleeting trends in favor of limewash textures, solid teak, honed stone, brass accents, calm lighting layers, and intuitive storage.",
+      "deliverables": [
+        "Space planning, furniture layout & Vastu-aligned bed/desk orientations",
+        "Material, stone, timber, veneer, fabric & color palette boards",
+        "Detailed false-ceiling, electrical, lighting & carpentry drawings",
+        "Kitchen, wardrobe & pooja unit bespoke detailing"
+      ],
+      "idealFor": ["New residences & builder flats", "Boutique offices & hospitality lounges", "Living, master suite & pooja room upgrades"],
+      "faqs": [
+        {"q": "Do you design custom pooja rooms?", "a": "Yes — serene, proportionate pooja spaces crafted in carved stone, teak, and soft warm brass lighting are a studio specialty."}
+      ]
+    },
+    {
+      "slug": "commercial-architecture",
+      "title": "Commercial Architecture",
+      "titleHindi": "व्यावसायिक वास्तुकला",
+      "shortDesc": "Brand-forward offices, showrooms, clinics, and mixed-use buildings designed for daylight, durability, and welcoming flow.",
+      "metaTitle": "Commercial Architecture Services | Offices, Showrooms & Retail | Shivam Vastu",
+      "metaDescription": "B.Arch commercial architecture for boutique offices, retail showrooms, clinics, and mixed-use buildings — combining functional planning with subtle Vastu balance.",
+      "targetKeyword": "commercial architect vastu",
+      "image": "/assets/images/project-commercial.jpg",
+      "imageAlt": "Modern boutique commercial office reception crafted in travertine, teak, and brass",
+      "intro": "Commercial architecture must serve business performance as faithfully as aesthetics. We design welcoming facades, intuitive circulation, energy-conscious daylighting, and durable interior envelopes that communicate quiet credibility.",
+      "deliverables": [
+        "Feasibility, parking, and zoning layout optimization",
+        "Architectural plans, facade identity & branding integration",
+        "Vastu-informed arrival, reception, and executive zoning",
+        "GFC drawings and periodic site review coordination"
+      ],
+      "idealFor": ["Boutique headquarters & corporate studios", "Flagship showrooms & retail buildings", "Clinics, diagnostic centers & hospitality projects"],
+      "faqs": [
+        {"q": "Can you work on mixed-use residential + retail plots?", "a": "Yes. We carefully separate public commercial access from private family circulation while maintaining directional clarity for both."}
+      ]
+    },
+    {
+      "slug": "floor-plan-review",
+      "title": "Floor Plan Review",
+      "titleHindi": "फ्लोर प्लान समीक्षा",
+      "shortDesc": "A crisp B.Arch + Vastu second opinion on your existing architect or builder floor plan before construction begins.",
+      "metaTitle": "Floor Plan Review Vastu & Architecture Audit | Shivam Vastu",
+      "metaDescription": "Expert floor plan review vastu and architectural audit before you construct or buy. Catch layout flaws, dark zones, and directional issues early.",
+      "targetKeyword": "floor plan review vastu",
+      "image": "/assets/images/service-vastu.jpg",
+      "imageAlt": "Architectural floor plan being reviewed with a brass compass and measuring tools",
+      "intro": "Before breaking ground or booking a flat, a disciplined second opinion saves lakhs in rework. We review your builder or architect's drawing through two lenses simultaneously: architectural ergonomics (daylight, circulation, dead space, furniture fit) and Vastu Shastra alignment.",
+      "deliverables": [
+        "Marked-up redline PDF highlighting strengths and friction points",
+        "Alternative zoning sketch where layout efficiency can be improved",
+        "Clear scorecard covering light, ventilation, circulation & Vastu",
+        "45-minute live review session with you or your project architect"
+      ],
+      "idealFor": ["Homeowners finalizing a builder floor plan", "Clients with an existing draft from another architect", "Real estate investors comparing flat options"],
+      "faqs": [
+        {"q": "How quickly is a floor plan review delivered?", "a": "Standard reviews are delivered within 3–5 working days after receiving a clear scaled plan and verified compass North."}
+      ]
+    },
+    {
+      "slug": "renovation-elevation",
+      "title": "Renovation & Elevation",
+      "titleHindi": "नवीनीकरण एवं एलिवेशन",
+      "shortDesc": "Thoughtful facade transformations, adaptive extensions, and timeless exterior elevations for existing homes and buildings.",
+      "metaTitle": "House Renovation & Elevation Design Architect | Shivam Vastu",
+      "metaDescription": "Transform existing homes with graceful elevation design, facade renovations, and Vastu-sensitive extensions by a B.Arch architect.",
+      "targetKeyword": "house elevation design architect",
+      "image": "/assets/images/project-elevation.jpg",
+      "imageAlt": "Modern Indian residence facade elevation renovation in warm cream stucco and burgundy recess",
+      "intro": "An existing structure holds history and embodied value. Rather than tearing down, our renovation and elevation work refreshes proportions, adds passive shading, upgrades materials, introduces graceful arched cues, and resolves spatial bottlenecks cleanly.",
+      "deliverables": [
+        "As-built documentation review & structural feasibility check",
+        "3D facade elevation concepts with material & lighting specification",
+        "Extension / floor-addition layout harmonized with Vastu",
+        "Construction drawings and facade detailing for contractors"
+      ],
+      "idealFor": ["Aging residences needing a refined modern facade", "Adding a floor, terrace lounge, or home office", "Aligning legacy rooms during major remodeling"],
+      "faqs": [
+        {"q": "Can you modernize an old elevation without heavy structural changes?", "a": "Yes — cladding, recessed reveals, slatted screens, plaster finishes, lighting, and balanced compound walls transform curb appeal efficiently."}
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-courtyard-villa",
+      "title": "Surya Courtyard Residence (Placeholder)",
+      "category": "combined",
+      "categoryLabel": "Vastu + Architecture",
+      "location": "Nashik, Maharashtra",
+      "area": "4,200 sq.ft.",
+      "year": "Sample Project",
+      "image": "/assets/images/project-villa.jpg",
+      "imageAlt": "Contemporary cream limewash courtyard villa with arched colonnade and shallow pool",
+      "summary": "Concept placeholder showcasing a ground-up east-facing courtyard home balancing morning daylight, central Brahmasthan openness, and sculpted sandstone arches."
+    },
+    {
+      "id": "proj-limewash-living",
+      "title": "Aranya Heritage Living Suite (Placeholder)",
+      "category": "architecture",
+      "categoryLabel": "Architecture & Interiors",
+      "location": "Ahmedabad, Gujarat",
+      "area": "2,650 sq.ft.",
+      "year": "Sample Project",
+      "image": "/assets/images/project-interior.jpg",
+      "imageAlt": "Minimal modern-traditional Indian living room with cream plaster and arched niche",
+      "summary": "Concept placeholder featuring limewash walls, warm teak millwork, an arched lit alcove, and muted maroon accents integrated without clutter."
+    },
+    {
+      "id": "proj-boutique-hq",
+      "title": "Kala Chambers Boutique Office (Placeholder)",
+      "category": "combined",
+      "categoryLabel": "Vastu + Architecture",
+      "location": "Gurugram, Delhi NCR",
+      "area": "3,100 sq.ft.",
+      "year": "Sample Project",
+      "image": "/assets/images/project-commercial.jpg",
+      "imageAlt": "Warm modern boutique office reception with fluted teak desk and travertine arch",
+      "summary": "Concept placeholder illustrating a calm commercial headquarters where visitor arrival, leadership cabins, and acoustics align cleanly."
+    },
+    {
+      "id": "proj-apartment-audit",
+      "title": "West-Facing Residence Vastu Alignment (Placeholder)",
+      "category": "vastu",
+      "categoryLabel": "Vastu Shastra",
+      "location": "Mumbai, Maharashtra",
+      "area": "1,850 sq.ft.",
+      "year": "Sample Project",
+      "image": "/assets/images/service-vastu.jpg",
+      "imageAlt": "Brass compass and cream residential floor plan during non-demolition Vastu review",
+      "summary": "Concept placeholder demonstrating zero-demolition directional zoning, lighting temperature shifts, and furniture re-orientation in a high-rise flat."
+    },
+    {
+      "id": "proj-twilight-elevation",
+      "title": "Shanti Villa Facade Renewal (Placeholder)",
+      "category": "architecture",
+      "categoryLabel": "Architecture & Elevation",
+      "location": "Pune, Maharashtra",
+      "area": "3,400 sq.ft.",
+      "year": "Sample Project",
+      "image": "/assets/images/project-elevation.jpg",
+      "imageAlt": "Modern Indian residence twilight elevation with cream stucco and slatted teak screens",
+      "summary": "Concept placeholder demonstrating a restrained facade renewal with deep maroon recess depth, slim arched balcony framing, and warm twilight sconces."
+    },
+    {
+      "id": "proj-industrial-campus",
+      "title": "Meridian Industrial Campus Zoning (Placeholder)",
+      "category": "vastu",
+      "categoryLabel": "Vastu Shastra",
+      "location": "Satpur MIDC, Nashik",
+      "area": "22,000 sq.ft.",
+      "year": "Sample Project",
+      "image": "/assets/images/service-combined.svg",
+      "imageAlt": "Translucent Vastu zoning grid aligned over industrial campus CAD drawing",
+      "summary": "Concept placeholder illustrating greenfield gate orientation, utility yard segregation, raw material storage, and logical production flow."
+    }
+  ],
+  "blogPosts": [
+    {
+      "slug": "vastu-tips-for-main-entrance",
+      "category": "Vastu Tips",
+      "title": "Understanding Main Entrance Vastu Without Myths or Fear",
+      "titleHindi": "मुख्य द्वार वास्तु: सरल और व्यावहारिक दृष्टिकोण",
+      "date": "2026-01-12",
+      "readTime": "5 min read",
+      "image": "/assets/images/project-villa.jpg",
+      "imageAlt": "Symmetrical arched teak main entrance opening into a sunlit Indian courtyard",
+      "excerpt": "Why light, clear thresholds, proportion, and honest compass readings matter far more than blanket rules about 'good' or 'bad' facing homes.",
+      "metaTitle": "Main Entrance Vastu Tips Without Myths | Shivam Vastu",
+      "metaDescription": "A calm, architect-led guide to main entrance Vastu. Learn how true North readings, natural light, and welcoming thresholds create harmony.",
+      "sections": [
+        {"heading": "Start with Verified Direction, Not Guesswork", "body": "Many homeowners misidentify their entrance facing by estimating from the street rather than measuring true magnetic North at the center of the plan. Before drawing any conclusion, map exact degrees on a scaled floor plan."},
+        {"heading": "Every Facing Can Be Planned Thoughtfully", "body": "Classical Vastu texts describe specific favorable entrance segments (padas) on all four sides — North, East, South, and West. An experienced architect aligns threshold depth, foyer lighting, door proportion, and internal sightlines to make the arrival calm and balanced."},
+        {"heading": "Practical Details That Immediately Elevate an Entry", "body": "Keep the doorway unobstructed and well-lit, avoid placing mirrors directly opposite the main threshold, use grounded natural materials like teak or stone, and maintain subtle order where footwear and parcels arrive."}
+      ]
+    },
+    {
+      "slug": "no-demolition-vastu-remedies-guide",
+      "category": "Remedies & FAQs",
+      "title": "Vastu Remedies Without Demolition: What Actually Works in Modern Flats",
+      "titleHindi": "बिना तोड़-फोड़ वास्तु उपाय: आधुनिक फ्लैट्स के लिए मार्गदर्शन",
+      "date": "2026-02-04",
+      "readTime": "6 min read",
+      "image": "/assets/images/project-interior.jpg",
+      "imageAlt": "Serene cream living room illustrating balanced lighting and subtle material harmony",
+      "excerpt": "Living in an apartment or leased office? Here is a grounded look at non-structural Vastu corrections — and how to spot fear-based advice.",
+      "metaTitle": "Vastu Remedies Without Demolition Guide | Shivam Vastu",
+      "metaDescription": "Practical guide to Vastu remedies without demolition for apartments and offices — covering zoning, lighting, color balance, and furniture alignment.",
+      "sections": [
+        {"heading": "Why Structural Demolition Is Rarely Necessary", "body": "Urban apartments rely on RCC shear walls and fixed plumbing shafts. Suggesting costly demolition in a completed home creates stress and waste. Instead, non-demolition adjustments restore balance through proportion, function, light, and material tone."},
+        {"heading": "Four Practical Non-Demolition Levers", "body": "First, refine how zones are used (e.g., shifting a study desk or sleeping direction). Second, tune color temperatures and natural illumination. Third, introduce calm finishes — stone, timber, matte brass, or soft linen. Fourth, declutter heavy storage from lighter northeast sectors."},
+        {"heading": "A Note on Integrity", "body": "At Shivam Vastu, we avoid fear-driven diagnoses and expensive decorative cures. Every recommendation is explained plainly so you understand the architectural and directional rationale before making any change."}
+      ]
+    },
+    {
+      "slug": "why-combine-vastu-with-architecture",
+      "category": "Vastu + Architecture",
+      "title": "Why You Should Appoint One Studio for Both Vastu & Architecture",
+      "titleHindi": "वास्तु और वास्तुकला का एकीकृत लाभ",
+      "date": "2026-02-22",
+      "readTime": "5 min read",
+      "image": "/assets/images/service-combined.svg",
+      "imageAlt": "Overhead architect desk combining Vastu grid vellum with residential floor plan",
+      "excerpt": "Separating your architect from your Vastu consultant leads to conflicting revisions and compromised rooms. Here is how integrated design solves it.",
+      "metaTitle": "Why Combine Vastu Shastra & Architecture | Shivam Vastu",
+      "metaDescription": "Discover the cost, time, and design advantages of hiring an integrated B.Arch architect and Vastu Shastra consultant from Day One.",
+      "sections": [
+        {"heading": "The Hidden Cost of Conflicting Advice", "body": "When a floor plan is drafted first and sent to a separate Vastu advisor later, structural columns, plumbing risers, and staircase geometry often clash with requested shifts — adding weeks of redesign and awkward leftover corners."},
+        {"heading": "One Mind, One Drawing Set", "body": "When a B.Arch architect works natively with Vastu Shastra, directional alignment, daylight, cross-ventilation, privacy, and exterior proportion evolve together in a single coherent drawing set."},
+        {"heading": "A Calmer Building Journey", "body": "Homeowners save revision cycles, avoid contradictory contractor instructions, and move into a residence that feels simultaneously modern, structurally disciplined, and authentically grounded."}
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Having Vishwesh ji handle the Vastu alignment and Vagishwari ji design our complete bungalow drawings under one roof saved us months of back-and-forth. Our home in Gangapur Road feels wonderfully calm and bright.",
+      "author": "Rajesh & Sunita Deshmukh",
+      "role": "Homeowners, Independent Bungalow (Sample)",
+      "location": "Nashik"
+    },
+    {
+      "quote": "No fear tactics and no unnecessary demolition. Every adjustment suggested for our Andheri flat was practical, tasteful, and clearly explained right on the floor plan.",
+      "author": "Neha Kulkarni",
+      "role": "Apartment Owner, Online Consultation (Sample)",
+      "location": "Mumbai"
+    },
+    {
+      "quote": "Their combined Vastu + Architecture approach gave us a modern Kothrud home that respected tradition without feeling dated. The ventilation and morning light in our living room are unmatched.",
+      "author": "Amit & Pallavi Joshi",
+      "role": "Homeowners, Vastu-Compliant House Design (Sample)",
+      "location": "Pune"
+    },
+    {
+      "quote": "We consulted Vishwesh Muley for our factory layout at Satpur MIDC before finalizing sheds and utilities. His calm, practical coordination with our civil engineer kept material flow effortless.",
+      "author": "Sandeep Patil",
+      "role": "Director, Manufacturing Unit (Sample)",
+      "location": "Nashik"
+    },
+    {
+      "quote": "We almost booked a resale flat in Thane without checking the layout properly. The floor plan review caught ventilation and directional concerns early and saved us a huge mistake.",
+      "author": "Priya & Rohan Mehta",
+      "role": "Homebuyers, Floor Plan Review (Sample)",
+      "location": "Mumbai"
+    },
+    {
+      "quote": "Vagishwari Muley redesigned our Baner office reception and cabins with warmth and simplicity. Clients immediately notice how peaceful and organized the studio feels.",
+      "author": "Aniket Gokhale",
+      "role": "Founder, Financial Advisory Firm (Sample)",
+      "location": "Pune"
+    },
+    {
+      "quote": "Our ancestral home near Panchavati needed a graceful renovation without tearing down core walls. The facade refresh and thoughtful zoning brought new life to the entire family home.",
+      "author": "Madhuri & Vivek Shinde",
+      "role": "Homeowners, Renovation & Elevation (Sample)",
+      "location": "Nashik"
+    },
+    {
+      "quote": "Professional, patient, and genuinely honest — both Vishwesh and Vagishwari listened to our lifestyle needs first before suggesting a single line on our Powai apartment interiors.",
+      "author": "Kavita & Deepak Nair",
+      "role": "Homeowners, Interior Design & Vastu (Sample)",
+      "location": "Mumbai"
+    }
+  ],
+  "processSteps": [
+    {
+      "number": "01",
+      "title": "Listening & Site Study",
+      "desc": "We begin with your family or business needs, plot/flat drawings, compass verification, sunlight, and surrounding context."
+    },
+    {
+      "number": "02",
+      "title": "Vastu + Spatial Zoning",
+      "desc": "Directional grids and architectural circulation are drafted together — balancing serenity, daylight, privacy, and function."
+    },
+    {
+      "number": "03",
+      "title": "Design & Detailed Drawings",
+      "desc": "We refine layouts, 3D elevations, material mood boards, and coordinated working drawings — or structured non-demolition reports."
+    },
+    {
+      "number": "04",
+      "title": "Guided Walkthrough & Support",
+      "desc": "Clear annotated deliverables, live review calls, and contractor coordination ensure every intention is crafted with integrity."
+    }
+  ],
+  "combinedComparison": [
+    {
+      "aspect": "Workflow",
+      "separate": "Multiple back-and-forth redesigns between architect and Vastu advisor",
+      "integrated": "Single unified brief, timeline, and coordinated drawing set from Day One"
+    },
+    {
+      "aspect": "Room Proportions",
+      "separate": "Awkward corridors, cramped toilets, or forced staircases after late edits",
+      "integrated": "Graceful proportions where Vastu zoning enhances daylight and airflow"
+    },
+    {
+      "aspect": "Aesthetics",
+      "separate": "Tension between traditional rules and contemporary architecture",
+      "integrated": "Timeless modern-Indian elegance rooted in honest materials and symmetry"
+    },
+    {
+      "aspect": "Integrity & Trust",
+      "separate": "Sometimes conflicting or fear-driven recommendations",
+      "integrated": "Calm, transparent rationale backed by B.Arch training and classical Shastra"
+    }
+  ],
+  "homeFaqs": [
+    {
+      "q": "What is the advantage of combining Vastu Shastra with B.Arch Architecture?",
+      "a": "When Vastutadnya Vishwesh Muley and Architect Vagishwari Muley collaborate on your plan from Day One, directional zoning, daylight, ventilation, plumbing risers, and exterior proportion evolve in one drawing set — avoiding costly late-stage redesigns and awkward leftover spaces."
+    },
+    {
+      "q": "Can Vastu corrections be done without demolition for an existing home or flat?",
+      "a": "Yes. Most completed apartments and leased offices cannot undergo civil demolition — and rarely need to. We focus on practical, calm non-demolition remedies such as zoning adjustments, furniture orientation, lighting balance, color harmony, and natural materials."
+    },
+    {
+      "q": "Do you offer online Vastu consultations and floor plan reviews outside Nashik?",
+      "a": "Yes. While our studio is based in Hirawadi, Nashik with regular on-site visits across Nashik, Mumbai, and Pune, we conduct structured online Vastu audits and architectural floor plan reviews worldwide via annotated CAD/PDF markups and live video walkthroughs."
+    },
+    {
+      "q": "What drawings or details should I share before booking a consultation?",
+      "a": "Please share a clear floor plan or plot dimension sketch (PDF, CAD, or top-down photo), verified North direction if known, your city, property type, and a short note on your goals. If you are unsure how to read North accurately, we guide you step by step."
+    },
+    {
+      "q": "How do you avoid fear-based or overly cluttered Vastu advice?",
+      "a": "Shivam Vastu is built on the ethos 'Crafted with Integrity.' We never prescribe superstitious cures or fear-driven fixes. Every recommendation is explained plainly so you understand both the classical Vastu principle and its practical architectural benefit."
+    }
+  ]
+}

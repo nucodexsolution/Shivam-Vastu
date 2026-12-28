@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "nashik",
+    "name": "Nashik",
+    "nameHindi": "नाशिक",
+    "state": "Maharashtra",
+    "region": "North Maharashtra",
+    "localNote": "Our home studio base in Hirawadi, Nashik — offering direct on-site Vastu Shastra audits, plot evaluations, industrial factory Vastu, and full B.Arch architectural commissions across Nashik city and nearby industrial belts.",
+    "neighborhoods": ["Hirawadi", "Panchavati", "College Road", "Gangapur Road", "Indira Nagar", "Pathardi Phata", "Satpur MIDC", "Ambad MIDC"],
+    "climateTip": "Nashik's pleasant climate and breezy monsoon evenings reward courtyard-led layouts that welcome gentle morning east light while buffering warm late-afternoon west sun."
+  },
+  {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "nameHindi": "मुंबई",
+    "state": "Maharashtra",
+    "region": "West India",
+    "localNote": "Specialized apartment Vastu evaluations, non-demolition remedies for high-rise flats, commercial offices, and calm modern interior architecture across Mumbai, Thane, and Navi Mumbai.",
+    "neighborhoods": ["Bandra", "Andheri", "Powai", "Dadar", "Borivali", "Thane", "Navi Mumbai"],
+    "climateTip": "Structural walls in high-rises cannot be relocated. We focus on practical furniture orientation, lighting balance, entry zoning, and calm interior remedies with zero demolition."
+  },
+  {
+    "slug": "pune",
+    "name": "Pune",
+    "nameHindi": "पुणे",
+    "state": "Maharashtra",
+    "region": "West India",
+    "localNote": "Helping Pune families, villa owners, and business teams plan Vastu-compliant homes, apartment interiors, and office spaces with clear CAD drawings and practical execution guidance.",
+    "neighborhoods": ["Koregaon Park", "Baner", "Wakad", "Kothrud", "Hinjewadi", "Viman Nagar", "Kalyani Nagar"],
+    "climateTip": "Cross-ventilation aligned with prevailing west breezes pairs gracefully with courtyard-centric layouts that protect both daylight and directional harmony."
+  },
+  {
+    "slug": "ahmedabad",
+    "name": "Ahmedabad",
+    "nameHindi": "अहमदाबाद",
+    "state": "Gujarat",
+    "region": "West India",
+    "localNote": "Providing Vastu Shastra consultancy, bungalow architecture, and commercial showroom design across Ahmedabad and Gandhinagar — on-site by appointment and online.",
+    "neighborhoods": ["SG Highway", "Bopal", "Sindhu Bhavan Road", "Satellite", "Navrangpura", "Prahlad Nagar", "GIFT City"],
+    "climateTip": "Hot summers make passive shading essential; thoughtful west-wall buffering and east-facing morning openings naturally harmonize both Vastu principles and energy efficiency."
+  },
+  {
+    "slug": "delhi-ncr",
+    "name": "Delhi NCR",
+    "nameHindi": "दिल्ली एनसीआर",
+    "state": "Delhi / Haryana / UP",
+    "region": "North India",
+    "localNote": "Serving homeowners, builders, and offices across South Delhi, Gurugram, Noida, and Faridabad with online consultations and integrated Vastu-compliant floor plan engineering.",
+    "neighborhoods": ["South Delhi", "Gurugram", "Noida", "Greater Noida", "Ghaziabad", "Faridabad", "Dwarka"],
+    "climateTip": "Urban NCR plots often face tight setbacks. Our B.Arch + Vastu review optimizes shafts, daylight wells, and non-demolition corrections within compact footprints."
+  },
+  {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "nameHindi": "बेंगलुरु",
+    "state": "Karnataka",
+    "region": "South India",
+    "localNote": "Offering online and scheduled site consultations for independent homes, villa plots, and calm modern workspaces across Bengaluru.",
+    "neighborhoods": ["Indiranagar", "Whitefield", "Koramangala", "Jayanagar", "HSR Layout", "Sarjapur Road", "Hebbal"],
+    "climateTip": "With Bengaluru's mild climate, generous indoor-outdoor sit-outs on the north or east sides strengthen both Vastu balance and day-to-day livability."
+  }
+]

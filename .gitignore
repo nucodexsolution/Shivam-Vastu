@@ -1,0 +1,23 @@
+# Secrets & Environment Variables (NEVER commit credentials!)
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Cloudflare / Wrangler local state & local databases
+.wrangler/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Python / OS / Editor junk
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel | Shivam Vastu (शिवम् वास्तु)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="adm-body">
+
+  <!-- LOGIN VIEW -->
+  <section id="login-view" class="adm-login">
+    <div class="adm-login__card">
+      <img src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu emblem" class="adm-login__logo" width="70" height="70">
+      <div class="adm-login__hindi">शिवम् वास्तु</div>
+      <h1 class="adm-login__title">Studio Admin Panel</h1>
+      <p class="adm-login__sub">Manage date-wise enquiries, AI Bot leads &amp; studio settings.</p>
+
+      <form id="login-form" class="adm-form" novalidate>
+        <div class="adm-field">
+          <label for="adm-user">Username</label>
+          <input id="adm-user" name="username" type="text" autocomplete="username" value="admin" required>
+        </div>
+        <div class="adm-field">
+          <label for="adm-pass">Password</label>
+          <input id="adm-pass" name="password" type="password" autocomplete="current-password" placeholder="Enter admin password" required>
+        </div>
+        <button type="submit" class="adm-btn adm-btn--gold adm-btn--full">Sign In</button>
+        <div id="login-error" class="adm-error is-hidden" role="alert"></div>
+      </form>
+
+      <div id="local-mode-box" class="adm-local-box is-hidden">
+        <p><strong>Local Preview Detected:</strong> Live server API (<code>/api/admin</code>) is not connected on this preview server.</p>
+        <button type="button" id="open-local-btn" class="adm-btn adm-btn--outline adm-btn--full">Open Local Preview (Browser Enquiries)</button>
+      </div>
+      <a class="adm-back-link" href="/">&larr; Back to Website</a>
+    </div>
+  </section>
+
+  <!-- DASHBOARD APP -->
+  <div id="app-view" class="adm-shell is-hidden">
+    <header class="adm-topbar">
+      <div class="adm-topbar__brand">
+        <img src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu" width="40" height="40">
+        <div>
+          <span class="adm-topbar__hindi">शिवम् वास्तु</span>
+          <span class="adm-topbar__tag">Admin Panel</span>
+        </div>
+      </div>
+
+      <nav class="adm-tabs" aria-label="Admin sections">
+        <button type="button" class="adm-tab is-active" data-tab="enquiries">Enquiries</button>
+        <button type="button" class="adm-tab" data-tab="settings">AI Bot Settings</button>
+      </nav>
+
+      <div class="adm-topbar__actions">
+        <span id="mode-pill" class="adm-pill">Live</span>
+        <a href="/" class="adm-btn adm-btn--ghost adm-btn--sm">View Site</a>
+        <button type="button" id="logout-btn" class="adm-btn adm-btn--outline-gold adm-btn--sm">Sign Out</button>
+      </div>
+    </header>
+
+    <main class="adm-main">
+      <!-- ENQUIRIES TAB -->
+      <section id="tab-enquiries">
+        <div class="adm-kpi-grid" id="kpi-grid">
+          <div class="adm-kpi"><span class="adm-kpi__label">Today (IST)</span><strong class="adm-kpi__val" id="kpi-today">0</strong></div>
+          <div class="adm-kpi"><span class="adm-kpi__label">Last 7 Days</span><strong class="adm-kpi__val" id="kpi-week">0</strong></div>
+          <div class="adm-kpi"><span class="adm-kpi__label">Total Enquiries</span><strong class="adm-kpi__val" id="kpi-total">0</strong></div>
+          <div class="adm-kpi"><span class="adm-kpi__label">AI Bot Leads</span><strong class="adm-kpi__val" id="kpi-bot">0</strong></div>
+          <div class="adm-kpi"><span class="adm-kpi__label">Contact Form</span><strong class="adm-kpi__val" id="kpi-form">0</strong></div>
+          <div class="adm-kpi adm-kpi--accent"><span class="adm-kpi__label">New / Pending</span><strong class="adm-kpi__val" id="kpi-new">0</strong></div>
+        </div>
+
+        <div class="adm-toolbar">
+          <input id="f-search" type="search" class="adm-input adm-input--search" placeholder="Search name, phone, city, service…">
+          <select id="f-source" class="adm-input" aria-label="Filter by source">
+            <option value="">All Sources</option>
+            <option value="ai_bot">AI Bot</option>
+            <option value="contact_form">Contact Form</option>
+          </select>
+          <select id="f-status" class="adm-input" aria-label="Filter by status">
+            <option value="">All Statuses</option>
+            <option value="new">New</option>
+            <option value="contacted">Contacted</option>
+            <option value="booked">Booked</option>
+            <option value="closed">Closed</option>
+          </select>
+          <input id="f-from" type="date" class="adm-input" aria-label="From date">
+          <input id="f-to" type="date" class="adm-input" aria-label="To date">
+          <button type="button" id="btn-export-csv" class="adm-btn adm-btn--gold adm-btn--sm">Export CSV</button>
+        </div>
+
+        <div class="adm-quick-dates">
+          <button type="button" class="adm-chip is-active" data-range="all">All Dates</button>
+          <button type="button" class="adm-chip" data-range="today">Today</button>
+          <button type="button" class="adm-chip" data-range="7d">Last 7 Days</button>
+          <button type="button" class="adm-chip" data-range="30d">Last 30 Days</button>
+          <button type="button" id="btn-seed-demo" class="adm-chip is-hidden">+ Load Sample Leads</button>
+        </div>
+
+        <div id="date-groups" class="adm-groups"></div>
+      </section>
+
+      <!-- SETTINGS TAB -->
+      <section id="tab-settings" class="is-hidden">
+        <div class="adm-settings-grid">
+          <div class="adm-card">
+            <h2 class="adm-card__title">Connection Status</h2>
+            <div class="adm-status-row">
+              <span>NVIDIA AI Key (<code>NVIDIA_API_KEY</code>)</span>
+              <span id="status-nvidia" class="adm-badge adm-badge--warn">Checking…</span>
+            </div>
+            <div class="adm-status-row">
+              <span>Cloudflare D1 Database (<code>DB</code>)</span>
+              <span id="status-db" class="adm-badge adm-badge--warn">Checking…</span>
+            </div>
+            <p class="adm-help">Your NVIDIA API key is kept strictly inside server-side environment variables and is never shown here or sent to visitors' browsers.</p>
+          </div>
+
+          <div class="adm-card">
+            <h2 class="adm-card__title">AI Greeting Bot Settings</h2>
+            <form id="settings-form" class="adm-form">
+              <label class="adm-toggle">
+                <input type="checkbox" id="s-auto-open" checked>
+                <span>Auto-greet visitors shortly after landing</span>
+              </label>
+              <div class="adm-field">
+                <label for="s-delay">Greeting Delay (seconds)</label>
+                <input id="s-delay" type="number" min="0" max="30" value="4">
+              </div>
+              <div class="adm-field">
+                <label for="s-model">NVIDIA Model ID</label>
+                <input id="s-model" type="text" value="qwen/qwen4-35b-a3b" placeholder="qwen/qwen4-35b-a3b">
+              </div>
+              <div class="adm-field">
+                <label for="s-welcome">Welcome Message</label>
+                <textarea id="s-welcome" rows="3"></textarea>
+              </div>
+              <button type="submit" class="adm-btn adm-btn--gold">Save Settings</button>
+              <div id="settings-status" class="adm-help"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- DETAIL DRAWER -->
+  <div id="detail-drawer" class="adm-drawer is-hidden" role="dialog" aria-modal="true" aria-label="Enquiry details">
+    <div class="adm-drawer__panel">
+      <div class="adm-drawer__head">
+        <h2 id="d-name">Enquiry</h2>
+        <button type="button" id="drawer-close" class="adm-drawer__close" aria-label="Close drawer">&times;</button>
+      </div>
+      <div id="drawer-body" class="adm-drawer__body"></div>
+    </div>
+  </div>
+
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>
