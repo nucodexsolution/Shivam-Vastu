@@ -1,57 +1,57 @@
 /* ==========================================================================
-   Shivam Vastu (शिवम् वास्तु) — Three-Layer Design Tokens
-   Derived from master logo (#812E2E textured burgundy + brushed metallic gold)
-   Every foreground/background pairing audited to WCAG 2.1 AA/AAA.
+   Shivam Vastu — Fresh, Sunlit Luxury Design Tokens (GAURIK + DECOR + LUXEHAUS)
+   Airy Cream/Ivory Canvas (88%) + Warm Walnut-Bronze Gradients + Subtle Maroon Jewel
    ========================================================================== */
 
 :root {
-  /* ------------------------------------------------------------------------
-     Layer 1: Primitive Tokens
-     ------------------------------------------------------------------------ */
-  --sv-maroon-950: #3B1012;
-  --sv-maroon-900: #5C151A;
-  --sv-maroon-800: #6B1A20;
-  --sv-maroon-700: #7A1E24; /* Primary brand maroon */
-  --sv-maroon-600: #812E2E; /* Exact sampled logo canvas */
-  --sv-maroon-100: #ECDBD6;
-  --sv-maroon-50:  #F4E9E6;
+  /* Light Sunlit Canvas (GAURIK / DECOR) */
+  --sv-ivory-50:  #FAF7F2;    /* Primary sunlit alabaster canvas */
+  --sv-ivory-100: #F2ECE1;    /* Warm sand-linen band */
+  --sv-ivory-200: #E5DDD0;    /* Soft stone hairline */
+  --sv-white:     #FFFFFF;    /* Crisp floating cards */
 
-  --sv-gold-800: #8A6514;   /* WCAG AA (4.93:1) text accent on cream */
-  --sv-gold-700: #A57C1E;   /* Deep antique brass rule */
-  --sv-gold-500: #D4A537;   /* Primary metallic gold (borders, icons, buttons w/ dark ink) */
-  --sv-gold-400: #E6BE5A;   /* WCAG AA (5.83:1) text on #7A1E24 & AAA on #5C151A */
-  --sv-gold-200: #F0D47E;   /* Highlight champagne gold (7.07:1 AAA on #7A1E24) */
-  --sv-gold-100: #F8E8B3;   /* Soft foil shimmer */
+  /* Warm Architectural Walnut-Espresso Gradients (replaces harsh black!) */
+  --sv-walnut-900: #261D18;   /* Warm dark walnut (never flat #000/#111 black) */
+  --sv-walnut-800: #362922;   /* Rich warm espresso */
+  --sv-walnut-700: #4A382E;   /* Sunlit bronze-taupe shadow */
 
-  --sv-cream-50:  #FBF6EC;  /* Primary warm cream canvas */
-  --sv-cream-100: #F3EADB;  /* Elevated linen card surface */
-  --sv-cream-200: #E7DAC4;  /* Soft warm border */
+  /* Ink */
+  --sv-ink-900: #231B16;      /* Warm espresso-charcoal ink (14.8:1 AAA on ivory) */
+  --sv-ink-700: #443730;
+  --sv-ink-600: #695A50;      /* Warm taupe muted ink (5.9:1 AA on ivory) */
 
-  --sv-ink-900: #2A1A17;    /* Primary body ink (15.49:1 AAA on cream) */
-  --sv-ink-700: #462D28;
-  --sv-ink-600: #5B3A35;    /* Secondary muted ink (9.28:1 AAA on cream) */
+  /* Warm Antique Bronze & Champagne Gold */
+  --sv-sand-800: #755427;     /* WCAG AA (5.8:1) text accent on ivory */
+  --sv-sand-700: #8C6635;     /* Primary warm bronze CTA & eyebrow */
+  --sv-sand-500: #C29B5C;     /* Warm brushed gold gradient mid */
+  --sv-sand-400: #D8B982;     /* Champagne highlight */
+  --sv-sand-200: #EBD8B3;     /* Soft sunlit gold */
 
-  --sv-whatsapp: #1F6E4A;      /* Refined heritage emerald (6.20:1 AA w/ white) */
+  /* Heritage Maroon Jewel (subtle 5% accent on logo & active states) */
+  --sv-maroon-700: #7A1E24;
+  --sv-maroon-600: #812E2E;
+  --sv-maroon-50:  #F7EFEF;
+
+  --sv-whatsapp: #1F6E4A;
   --sv-whatsapp-dark: #165437;
   --sv-error: #9B2226;
   --sv-success: #1F6E4A;
 
   /* Typography */
-  --font-devanagari: "Tiro Devanagari Hindi", "Noto Serif Devanagari", Georgia, serif;
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  /* Fluid Type Scale */
-  --text-xs: 0.78rem;
-  --text-sm: 0.9rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.35rem;
-  --text-2xl: clamp(1.55rem, 2.2vw, 2rem);
-  --text-3xl: clamp(2rem, 3.4vw, 2.85rem);
-  --text-4xl: clamp(2.45rem, 4.6vw, 3.75rem);
+  /* Fluid Editorial Scale */
+  --text-xs: 0.74rem;
+  --text-sm: 0.89rem;
+  --text-base: 0.98rem;
+  --text-lg: 1.12rem;
+  --text-xl: 1.32rem;
+  --text-2xl: clamp(1.5rem, 2.1vw, 1.9rem);
+  --text-3xl: clamp(2.05rem, 3.3vw, 2.95rem);
+  --text-4xl: clamp(2.65rem, 5vw, 4.25rem);
 
-  /* Spacing Scale (8px base, spacious editorial rhythm) */
+  /* Spacing Scale */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -61,69 +61,64 @@
   --space-8: 2rem;
   --space-10: 2.5rem;
   --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --space-24: 6rem;
+  --space-16: 4.5rem;
+  --space-20: 5.5rem;
+  --space-24: 6.5rem;
 
-  /* Radii & Shadows */
-  --radius-sm: 4px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
-  --radius-arch: 999px 999px 8px 8px;
+  /* Radii & Soft Daylight Shadows */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-arch: 999px 999px 10px 10px;
   --radius-pill: 999px;
 
-  --shadow-sm: 0 2px 10px rgba(42, 26, 23, 0.06);
-  --shadow-md: 0 10px 30px rgba(42, 26, 23, 0.10);
-  --shadow-lg: 0 22px 54px rgba(59, 16, 18, 0.22);
-  --shadow-gold: 0 8px 24px rgba(212, 165, 55, 0.24);
+  --shadow-sm: 0 4px 16px rgba(54, 41, 34, 0.05);
+  --shadow-md: 0 14px 36px rgba(54, 41, 34, 0.08);
+  --shadow-lg: 0 24px 60px rgba(54, 41, 34, 0.13);
+  --shadow-float: 0 20px 50px rgba(54, 41, 34, 0.09);
+  --shadow-gold: 0 10px 26px rgba(140, 102, 53, 0.24);
 
   /* Motion */
   --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
-  --duration-fast: 180ms;
-  --duration-base: 320ms;
-  --duration-slow: 600ms;
+  --duration-fast: 200ms;
+  --duration-base: 360ms;
+  --duration-slow: 720ms;
 
   /* Layout */
-  --container-max: 1220px;
-  --container-narrow: 840px;
-  --header-height: 78px;
-  --mobile-dock-height: 68px;
+  --container-max: 1260px;
+  --container-narrow: 860px;
+  --announce-height: 36px;
+  --header-height: 76px;
 
-  /* Procedural plaster-grain SVG texture (subtle tactile warmth) */
-  --texture-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
+  --texture-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
 
-  /* ------------------------------------------------------------------------
-     Layer 2: Semantic Tokens
-     ------------------------------------------------------------------------ */
-  --bg-page: var(--sv-cream-50);
-  --bg-surface: var(--sv-cream-100);
-  --bg-tint: var(--sv-maroon-50);
-  --bg-brand: var(--sv-maroon-700);
-  --bg-brand-dark: var(--sv-maroon-900);
-  --bg-logo-match: var(--sv-maroon-600);
+  /* Semantic Aliases */
+  --bg-page: var(--sv-ivory-50);
+  --bg-surface: var(--sv-ivory-100);
+  --bg-brand: var(--sv-walnut-800);
+  --bg-brand-dark: var(--sv-walnut-900);
 
   --text-primary: var(--sv-ink-900);
   --text-secondary: var(--sv-ink-600);
-  --text-heading-light: var(--sv-maroon-700);
-  --text-accent-light: var(--sv-gold-800);
-  --text-on-dark: var(--sv-cream-50);
-  --text-gold-on-dark: var(--sv-gold-400);
-  --text-gold-bright: var(--sv-gold-200);
+  --text-heading-light: var(--sv-ink-900);
+  --text-accent-light: var(--sv-sand-700);
+  --text-on-dark: var(--sv-ivory-50);
+  --text-gold-on-dark: var(--sv-sand-400);
+  --text-gold-bright: var(--sv-sand-200);
 
-  --border-subtle: var(--sv-cream-200);
-  --border-gold: var(--sv-gold-500);
-  --border-gold-soft: rgba(212, 165, 55, 0.38);
+  --border-hairline: rgba(54, 41, 34, 0.10);
+  --border-subtle: var(--sv-ivory-200);
+  --border-gold: var(--sv-sand-500);
+  --border-gold-soft: rgba(194, 155, 92, 0.34);
 
-  --focus-ring-light: 0 0 0 3px var(--sv-maroon-700);
-  --focus-ring-dark: 0 0 0 3px var(--sv-gold-200);
+  --focus-ring-light: 0 0 0 3px var(--sv-sand-700);
+  --focus-ring-dark: 0 0 0 3px var(--sv-sand-200);
 
-  /* ------------------------------------------------------------------------
-     Layer 3: Component Tokens
-     ------------------------------------------------------------------------ */
-  --btn-gold-bg: linear-gradient(135deg, #D4A537 0%, #E8C460 52%, #C9972A 100%);
-  --btn-gold-ink: var(--sv-maroon-950);
-  --btn-maroon-bg: var(--sv-maroon-700);
-  --btn-maroon-ink: var(--sv-cream-50);
+  --btn-gold-bg: linear-gradient(135deg, #8C6635 0%, #B38A4C 55%, #825E30 100%);
+  --btn-gold-ink: #FFFFFF;
+  --btn-maroon-bg: linear-gradient(135deg, #362922 0%, #4A382E 100%);
+  --btn-maroon-ink: #FFFFFF;
   --btn-wa-bg: var(--sv-whatsapp);
   --btn-wa-ink: #FFFFFF;
 }

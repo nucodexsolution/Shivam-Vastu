@@ -1,10 +1,9 @@
 /* ==========================================================================
-   Shivam Vastu (शिवम् वास्तु) — Modern Architectural Motion System
-   Calm, GPU-composited choreography (transform / opacity / clip-path only).
+   Shivam Vastu — Modern Architectural Motion System (v8)
+   Smooth GPU-composited card, image, section & scroll choreography.
    Strictly respects prefers-reduced-motion.
    ========================================================================== */
 
-/* 1. Metallic Gold Reading Progress Bar */
 .sv-scroll-progress {
   position: fixed;
   top: 0;
@@ -14,153 +13,117 @@
   z-index: 1500;
   transform-origin: 0 50%;
   transform: scaleX(0);
-  background: linear-gradient(90deg, #B88A22 0%, #E6BE5A 50%, #F0D47E 100%);
-  box-shadow: 0 0 8px rgba(230, 190, 90, 0.45);
+  background: linear-gradient(90deg, #8C6635 0%, #C29B5C 55%, #7A1E24 100%);
   pointer-events: none;
 }
 
-/* 2. Sticky Header Scroll Elevation */
 .site-header {
   transition: background-color 280ms var(--ease-calm),
               box-shadow 280ms var(--ease-calm),
               border-color 280ms var(--ease-calm);
 }
 
-.site-header.is-scrolled {
-  background: rgba(74, 16, 20, 0.985);
-  box-shadow: 0 12px 32px rgba(32, 8, 10, 0.34);
-  border-bottom-color: rgba(230, 190, 90, 0.55);
-}
-
-/* 3. Gold CTA Specular Sheen Sweep */
-.btn--gold {
+/* Specular Sheen Sweep on Primary Pill CTAs */
+.btn--gold,
+.btn--maroon {
   position: relative;
   overflow: hidden;
 }
 
-.btn--gold::after {
+.btn--gold::after,
+.btn--maroon::after {
   content: "";
   position: absolute;
   top: 0;
   left: -120%;
-  width: 65%;
+  width: 60%;
   height: 100%;
-  background: linear-gradient(105deg, transparent 0%, rgba(255, 250, 225, 0.48) 50%, transparent 100%);
+  background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.32) 50%, transparent 100%);
   transform: skewX(-18deg);
-  transition: left 620ms var(--ease-calm);
+  transition: left 640ms var(--ease-calm);
   pointer-events: none;
 }
 
-.btn--gold:hover::after {
-  left: 140%;
+.btn--gold:hover::after,
+.btn--maroon:hover::after {
+  left: 145%;
 }
 
-/* Everything animated sits safely inside prefers-reduced-motion */
 @media (prefers-reduced-motion: no-preference) {
 
-  /* 4. Hero Ambient Background Drift (Ken Burns Architectural Breath) */
+  /* 1. Hero Ambient Daylight Breath */
   .hero__bg {
     animation: svHeroBreath 18s ease-in-out infinite alternate;
     will-change: transform;
   }
-
   @keyframes svHeroBreath {
-    from { transform: scale(1.01) translate3d(0, 0, 0); }
-    to   { transform: scale(1.07) translate3d(-1%, -0.8%, 0); }
+    from { transform: scale(1.0) translate3d(0, 0, 0); }
+    to   { transform: scale(1.06) translate3d(-1%, -0.6%, 0); }
   }
 
-  /* 5. Hero Staggered Entrance */
-  .hero__grid > div:first-child > * {
+  /* 2. Hero Staggered Entrance */
+  .hero__copy > *,
+  .hero__stats > * {
     opacity: 0;
-    transform: translateY(20px);
-    animation: svRiseIn 780ms var(--ease-calm) forwards;
+    transform: translateY(22px);
+    animation: svRiseIn 780ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
-  .hero__grid > div:first-child > *:nth-child(1) { animation-delay: 80ms; }
-  .hero__grid > div:first-child > *:nth-child(2) { animation-delay: 160ms; }
-  .hero__grid > div:first-child > *:nth-child(3) { animation-delay: 250ms; }
-  .hero__grid > div:first-child > *:nth-child(4) { animation-delay: 340ms; }
-  .hero__grid > div:first-child > *:nth-child(5) { animation-delay: 420ms; }
-  .hero__grid > div:first-child > *:nth-child(6) { animation-delay: 500ms; }
+  .hero__copy > *:nth-child(1) { animation-delay: 60ms; }
+  .hero__copy > *:nth-child(2) { animation-delay: 150ms; }
+  .hero__copy > *:nth-child(3) { animation-delay: 230ms; }
+  .hero__copy > *:nth-child(4) { animation-delay: 300ms; }
+  .hero__copy > *:nth-child(5) { animation-delay: 380ms; }
 
-  .hero__logo-showcase .logo-medallion {
-    opacity: 0;
-    transform: scale(0.92) translateY(16px);
-    animation: svMedallionIn 980ms var(--ease-calm) 220ms forwards,
-               svGentleFloat 6.5s ease-in-out 1.2s infinite;
-    will-change: transform, opacity;
-  }
+  .hero__stats > *:nth-child(1) { animation-delay: 420ms; }
+  .hero__stats > *:nth-child(2) { animation-delay: 500ms; }
+  .hero__stats > *:nth-child(3) { animation-delay: 580ms; }
+  .hero__stats > *:nth-child(4) { animation-delay: 660ms; }
 
   @keyframes svRiseIn {
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  @keyframes svMedallionIn {
-    to { opacity: 1; transform: scale(1) translateY(0); }
-  }
-
-  @keyframes svGentleFloat {
-    0%, 100% { transform: translateY(0); }
-    50%      { transform: translateY(-7px); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
   }
 
   /* Interior Page Hero Entrance */
   .page-hero .container > * {
     opacity: 0;
-    transform: translateY(16px);
-    animation: svRiseIn 650ms var(--ease-calm) forwards;
+    transform: translateY(18px);
+    animation: svRiseIn 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
   .page-hero .container > *:nth-child(1) { animation-delay: 40ms; }
   .page-hero .container > *:nth-child(2) { animation-delay: 110ms; }
   .page-hero .container > *:nth-child(3) { animation-delay: 180ms; }
-  .page-hero .container > *:nth-child(4) { animation-delay: 250ms; }
-  .page-hero .container > *:nth-child(5) { animation-delay: 320ms; }
+  .page-hero .container > *:nth-child(4) { animation-delay: 260ms; }
 
-  /* 6. Scroll Reveal Variants (with sibling stagger set via --stagger) */
+  /* 3. Card, Panel & Section Scroll Reveals (Smooth Spring-Deceleration + Stagger) */
   .js-ready .reveal {
     opacity: 0;
-    transform: translateY(26px);
-    transition: opacity 720ms var(--ease-calm) var(--reveal-delay, 0ms),
-                transform 720ms var(--ease-calm) var(--reveal-delay, 0ms);
+    transform: translateY(32px) scale(0.975);
+    transition: opacity 760ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+                transform 820ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
     will-change: transform, opacity;
   }
 
-  .js-ready .reveal-left {
-    opacity: 0;
-    transform: translateX(-28px);
-    transition: opacity 760ms var(--ease-calm) var(--reveal-delay, 0ms),
-                transform 760ms var(--ease-calm) var(--reveal-delay, 0ms);
-  }
-
-  .js-ready .reveal-right {
-    opacity: 0;
-    transform: translateX(28px);
-    transition: opacity 760ms var(--ease-calm) var(--reveal-delay, 0ms),
-                transform 760ms var(--ease-calm) var(--reveal-delay, 0ms);
-  }
-
-  .js-ready .reveal.is-visible,
-  .js-ready .reveal-left.is-visible,
-  .js-ready .reveal-right.is-visible {
+  .js-ready .reveal.is-visible {
     opacity: 1;
-    transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0) scale(1);
   }
 
-  /* 7. Cinematic Image Curtain Reveal & Zoom-Settle */
+  /* 4. Image Curtain Wipe + Zoom-Settle on Cards, Tiles & Frames */
   .js-ready .sv-img-reveal {
     overflow: hidden;
-    clip-path: inset(8% 0 0 0 round 6px);
-    opacity: 0.15;
-    transition: clip-path 900ms var(--ease-calm) var(--reveal-delay, 0ms),
-                opacity 680ms var(--ease-calm) var(--reveal-delay, 0ms);
+    clip-path: inset(12% 0 0 0 round 14px);
+    opacity: 0.1;
+    transition: clip-path 920ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+                opacity 680ms ease-out var(--reveal-delay, 0ms);
   }
 
   .js-ready .sv-img-reveal img {
-    transform: scale(1.09);
-    transition: transform 1100ms var(--ease-calm) var(--reveal-delay, 0ms);
+    transform: scale(1.10);
+    transition: transform 1150ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
   }
 
   .js-ready .sv-img-reveal.is-visible {
-    clip-path: inset(0 0 0 0 round 6px);
+    clip-path: inset(0 0 0 0 round 14px);
     opacity: 1;
   }
 
@@ -168,58 +131,54 @@
     transform: scale(1);
   }
 
-  /* Preserve subtle arch-frame clipping on arched windows */
-  .js-ready .arch-frame__inner.sv-img-reveal,
-  .js-ready .arch-frame__inner.sv-img-reveal.is-visible {
-    clip-path: none;
-    border-radius: var(--radius-arch);
-    opacity: 1;
-  }
-
   /* Keep smooth hover zoom after image finishes reveal */
   .card:hover .card__media.sv-img-reveal.is-visible img,
+  .cat-tile.sv-img-reveal.is-visible:hover img,
+  .mini-card:hover .mini-card__img.sv-img-reveal.is-visible img,
   .arch-frame:hover .arch-frame__inner.sv-img-reveal.is-visible img {
-    transform: scale(1.045);
-    transition-duration: 520ms;
+    transform: scale(1.06);
+    transition-duration: 540ms;
     transition-delay: 0ms;
   }
 
-  /* 8. Ornamental Gold Rules & Divider Draw-In */
+  /* Interactive Card Lift */
+  .card,
+  .cat-tile,
+  .step-card,
+  .quote-card,
+  .city-pill,
+  .mini-card {
+    transition: transform 360ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 360ms cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 280ms ease;
+  }
+
+  .step-card:hover,
+  .quote-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* 5. Ornamental Rules Draw-In */
   .js-ready .gold-rule,
   .js-ready .ornament-divider {
     opacity: 0;
-    transform: scaleX(0.4);
-    transition: transform 820ms var(--ease-calm), opacity 620ms var(--ease-calm);
+    transform: scaleX(0.35);
+    transition: transform 820ms cubic-bezier(0.16, 1, 0.3, 1), opacity 600ms ease;
   }
-
-  .js-ready .gold-rule--left {
-    transform-origin: 0 50%;
-  }
-
   .js-ready .gold-rule.is-visible,
   .js-ready .ornament-divider.is-visible {
     opacity: 1;
     transform: scaleX(1);
   }
 
-  /* 9. Subtle Living Pulses on Floating CTAs */
-  .floating-wa__pulse {
-    animation: svPulseGreen 2.2s ease-out infinite;
-  }
-
-  @keyframes svPulseGreen {
-    0%   { box-shadow: 0 0 0 0 rgba(168, 240, 198, 0.75); }
-    75%  { box-shadow: 0 0 0 8px rgba(168, 240, 198, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(168, 240, 198, 0); }
-  }
-
+  /* 6. Floating CTA Status Dots */
   .sv-bot__dot {
     animation: svPulseGold 2.6s ease-out infinite;
   }
-
   @keyframes svPulseGold {
-    0%   { box-shadow: 0 0 0 0 rgba(240, 212, 126, 0.75); }
-    75%  { box-shadow: 0 0 0 8px rgba(240, 212, 126, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(240, 212, 126, 0); }
+    0%   { box-shadow: 0 0 0 0 rgba(235, 216, 179, 0.75); }
+    75%  { box-shadow: 0 0 0 8px rgba(235, 216, 179, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(235, 216, 179, 0); }
   }
 }

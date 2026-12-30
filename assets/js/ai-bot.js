@@ -52,7 +52,7 @@
   let settings = {
     autoOpen: true,
     delayMs: 3500,
-    welcomeMessage: "Namaste! Welcome to Shivam Vastu (शिवम् वास्तु). I can guide you on Vastu Shastra, B.Arch Architecture, or both combined. May I know your name and which service you're looking for?"
+    welcomeMessage: "Namaste! Welcome to Shivam Vastu. I can guide you on Vastu Shastra, B.Arch Architecture, or both combined. May I know your name and which service you're looking for?"
   };
 
   try {
@@ -75,7 +75,7 @@
         '<div class="sv-bot__brand">' +
           '<img src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu" width="38" height="38">' +
           '<div>' +
-            '<div class="sv-bot__title">शिवम् वास्तु Assistant</div>' +
+            '<div class="sv-bot__title">Shivam Vastu Assistant</div>' +
             '<div class="sv-bot__subtitle">Vishwesh &amp; Vagishwari Muley Studio</div>' +
           '</div>' +
         '</div>' +

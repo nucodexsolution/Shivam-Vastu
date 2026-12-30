@@ -1,11 +1,11 @@
 {
   "brand": {
     "name": "Shivam Vastu",
-    "wordmarkHindi": "शिवम् वास्तु",
+    "wordmarkHindi": "Shivam Vastu",
     "tagline": "Crafted with Integrity",
-    "taglineHindi": "सत्यनिष्ठा से निर्मित",
+    "taglineHindi": "40+ Years of Vedic Heritage",
     "subheadline": "Integrated Vastu Shastra Consultancy & B.Arch Architecture Studio",
-    "foundedYear": "[YEAR — TO BE VERIFIED]"
+    "foundedYear": "Four-decade family Vedic legacy"
   },
   "contact": {
     "phoneDisplay": "+91 93265 93788",
@@ -26,20 +26,20 @@
     {
       "name": "Vishwesh Muley",
       "role": "Vastutadnya · Vastu Shastra Consultant",
-      "roleHindi": "वास्तुतज्ञ",
+      "roleHindi": "Vastu Shastra Specialist",
       "initials": "VM",
       "photo": "/assets/images/vishwesh-muley.jpg",
       "photoNote": "Add photo as assets/images/vishwesh-muley.jpg (4:5 portrait recommended)",
-      "summary": "Guides residential, commercial, industrial, plot analysis, and practical non-demolition Vastu consultations rooted in classical Shastra and calm clarity."
+      "summary": "Carrying forward a four-decade family tradition of Vedic study to guide residential, commercial, industrial, plot analysis, and practical non-demolition Vastu consultations."
     },
     {
       "name": "Vagishwari Muley",
       "role": "Principal Architect (B.Arch)",
-      "roleHindi": "वास्तुविद (B.Arch)",
+      "roleHindi": "Architecture & Spatial Design",
       "initials": "VM",
       "photo": "/assets/images/vagishwari-muley.jpg",
       "photoNote": "Add photo as assets/images/vagishwari-muley.jpg (4:5 portrait recommended)",
-      "summary": "Leads architectural planning, Vastu-compliant house design, interiors, elevations, and coordinated CAD/GFC working drawings."
+      "summary": "Leads architectural planning, Vastu-compliant house design, refined modern interiors, exterior elevations, and coordinated CAD/GFC working drawings."
     }
   ],
   "founder": {
@@ -47,28 +47,30 @@
     "title": "Vastutadnya & Principal Architect (B.Arch)",
     "degree": "B.Arch — Vagishwari Muley ([University Name, Year — To Be Verified])",
     "coaRegistration": "[Council of Architecture (COA) Reg. No.: CA/XXXX/XXXXX — To Be Verified]",
-    "experience": "[Years of Practice — To Be Verified]",
+    "experience": "Rooted in 40+ years of family Vedic & Purohit heritage",
+    "legacyTitle": "Four Decades of Vedic Wisdom & Sacred Tradition",
+    "legacyHonoree": "Shri Mukund Vijayrao Muley",
     "bioParagraphs": [
-      "Based in Hirawadi, Nashik, Shivam Vastu brings together Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch) under one calm, trustworthy studio serving families and businesses across Nashik, Mumbai, Pune, and online worldwide.",
-      "Shivam Vastu was built on a straightforward conviction: spatial harmony should never come at the expense of structural integrity, natural daylight, or modern livability. Every commission is approached with honest communication, transparent drawings, and respect for how people actually live and work.",
-      "Academic institution details, Council of Architecture (COA) registration number, and practice years marked in brackets below are placeholders and should be verified before public launch."
+      "The inspiration behind Shivam Vastu springs from our family's rich heritage of Vedic knowledge and spiritual tradition. For over four decades, our father, Shri Mukund Vijayrao Muley, has served with deep devotion as a Purohit — studying, practicing, and sharing Vedic wisdom and ancient scriptures.",
+      "Carrying forward that knowledge, experience, and dedication is the guiding foundation of Shivam Vastu. Drawing from this lineage, our studio pairs an in-depth study of classical Vastu Shastra principles with modern B.Arch architectural design led by Vishwesh Muley and Vagishwari Muley in Hirawadi, Nashik.",
+      "Our mission is simple and enduring: to preserve our rich heritage, pass its clarity and values to future generations, and build a calm, harmonious bridge between traditional Vastu wisdom and contemporary living."
     ],
     "credentials": [
       {
+        "label": "Family Legacy",
+        "value": "40+ Years of Vedic & Purohit Heritage — Shri Mukund Vijayrao Muley"
+      },
+      {
         "label": "Vastutadnya",
-        "value": "Vishwesh Muley — Vastu Shastra Consultant ([Lineage / Details To Be Verified])"
+        "value": "Vishwesh Muley — Vastu Shastra Consultant"
       },
       {
         "label": "Architect",
-        "value": "Vagishwari Muley — Bachelor of Architecture (B.Arch) ([Verify University & Year])"
+        "value": "Vagishwari Muley — Bachelor of Architecture (B.Arch) [Verify University & Year]"
       },
       {
         "label": "Council Registration",
         "value": "COA Reg. No.: [CA/XXXX/XXXXX — To Be Verified]"
-      },
-      {
-        "label": "Studio Base & Reach",
-        "value": "Hirawadi, Nashik · Serving Nashik, Mumbai, Pune & Online Worldwide"
       }
     ]
   },

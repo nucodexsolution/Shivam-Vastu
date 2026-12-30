@@ -289,6 +289,98 @@
       .replace(/"/g, "&quot;");
   }
 
+  // 7. Hero 3-Slide Auto-Switch (Every 5 Seconds) + 3 Interactive Cards
+  const heroRoot = document.querySelector("[data-hero-slider]");
+  if (heroRoot) {
+    const slides = heroRoot.querySelectorAll("[data-hero-slide]");
+    const cards = heroRoot.querySelectorAll("[data-hero-card]");
+    const cardsWrap = heroRoot.querySelector(".hero__cards");
+    const copyBox = heroRoot.querySelector("[data-hero-copy]");
+    const titleEl = heroRoot.querySelector("[data-hero-title]");
+    const leadEl = heroRoot.querySelector("[data-hero-lead]");
+    const sealEl = heroRoot.querySelector("[data-hero-seal]");
+
+    const SLIDE_DATA = [
+      {
+        seal: "Trusted Vastu Shastra Consultant & B.Arch Studio",
+        titleMain: "Vastu Consultant",
+        titleMuted: "for Harmonious Living.",
+        lead: "Led by Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch), Shivam Vastu brings four decades of Vedic heritage into calm, non-demolition Vastu consultancy."
+      },
+      {
+        seal: "Integrated Vastu + Architecture Studio",
+        titleMain: "Designed Together",
+        titleMuted: "from Day One.",
+        lead: "One studio uniting Vastu directional alignment, natural daylight, and B.Arch engineering — eliminating costly redesigns and awkward floor plans."
+      },
+      {
+        seal: "Four Decades of Vedic Heritage",
+        titleMain: "Calm Interiors",
+        titleMuted: "Crafted with Integrity.",
+        lead: "Timeless residential and commercial spaces across Nashik, Mumbai, Pune, and online worldwide — grounded in clarity without superstition."
+      }
+    ];
+
+    let activeIdx = 0;
+    let timer = null;
+
+    function goToSlide(idx) {
+      activeIdx = (idx + slides.length) % slides.length;
+      slides.forEach(function (img, i) { img.classList.toggle("is-active", i === activeIdx); });
+      cards.forEach(function (btn, i) {
+        const isCurrent = i === activeIdx;
+        btn.classList.toggle("is-active", isCurrent);
+        btn.setAttribute("aria-pressed", isCurrent ? "true" : "false");
+        // Restart 5s bar cleanly
+        const bar = btn.querySelector(".hero-card__bar");
+        if (bar) {
+          bar.style.animation = "none";
+          void bar.offsetWidth;
+          bar.style.animation = "";
+        }
+      });
+
+      const d = SLIDE_DATA[activeIdx];
+      if (d && copyBox) {
+        copyBox.classList.add("is-switching");
+        setTimeout(function () {
+          if (sealEl) sealEl.textContent = d.seal;
+          if (titleEl) {
+            titleEl.innerHTML = d.titleMain + '<span class="hero__line-muted">' + d.titleMuted + "</span>";
+          }
+          if (leadEl) leadEl.textContent = d.lead;
+          copyBox.classList.remove("is-switching");
+        }, 180);
+      }
+    }
+
+    function startTimer() {
+      if (reducedMotion) return;
+      clearInterval(timer);
+      timer = setInterval(function () { goToSlide(activeIdx + 1); }, 5000);
+    }
+
+    cards.forEach(function (btn, i) {
+      btn.addEventListener("click", function () {
+        goToSlide(i);
+        startTimer();
+      });
+    });
+
+    if (cardsWrap) {
+      cardsWrap.addEventListener("mouseenter", function () {
+        cardsWrap.classList.add("is-paused");
+        clearInterval(timer);
+      });
+      cardsWrap.addEventListener("mouseleave", function () {
+        cardsWrap.classList.remove("is-paused");
+        startTimer();
+      });
+    }
+
+    startTimer();
+  }
+
   // 6. Modern Architectural Motion System
   // - Gold scroll progress bar & elevated sticky header
   // - Auto-staggered scroll reveals for sections, cards, FAQs & gold rules
@@ -317,25 +409,27 @@
   window.addEventListener("scroll", updateScrollChrome, { passive: true });
   updateScrollChrome();
 
-  // 6b. Auto-tag sections, cards, images, and gold rules for smooth choreography
-  document.querySelectorAll(".section-header, .step-card, .faq-item, .notice-banner, .trust-strip__grid > div").forEach(function (el) {
+  // 6b. Auto-tag sections, cards, panels, images, and gold rules for smooth choreography
+  document.querySelectorAll(
+    ".section-header, .section-head-row, .floating-trust__card, .cat-tile, .card, .dark-showcase, .legacy-panel, .step-card, .city-pill, .faq-item, .notice-banner, .contact-panel, .form-card, .profile-card"
+  ).forEach(function (el) {
     if (!el.classList.contains("reveal")) el.classList.add("reveal");
   });
 
-  document.querySelectorAll(".card__media, .arch-frame__inner").forEach(function (el) {
+  document.querySelectorAll(".card__media, .cat-tile, .mini-card__img, .arch-frame__inner").forEach(function (el) {
     if (el.closest(".hero")) return;
     el.classList.add("sv-img-reveal");
   });
 
   // Apply gentle sibling stagger across grid & list items
-  document.querySelectorAll(".grid, .city-grid, .faq-list, .trust-strip__grid").forEach(function (group) {
+  document.querySelectorAll(".grid, .tile-grid, .city-grid, .faq-list, .floating-trust__card").forEach(function (group) {
     const children = group.children;
     for (let i = 0; i < children.length; i++) {
       const child = children[i];
-      const delay = Math.min(i, 5) * 80;
+      const delay = Math.min(i, 5) * 90;
       child.style.setProperty("--reveal-delay", delay + "ms");
       const media = child.querySelector && child.querySelector(".sv-img-reveal");
-      if (media) media.style.setProperty("--reveal-delay", (delay + 60) + "ms");
+      if (media) media.style.setProperty("--reveal-delay", (delay + 70) + "ms");
     }
   });
 

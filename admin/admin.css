@@ -17,11 +17,8 @@
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background:
-    var(--texture-grain),
-    radial-gradient(circle at 20% 15%, rgba(230, 190, 90, 0.14), transparent 45%),
-    linear-gradient(155deg, #7A1E24 0%, #5C151A 60%, #3B1012 100%);
-  background-blend-mode: overlay, normal, normal;
+  background: var(--texture-grain), linear-gradient(155deg, #231E1B 0%, #171412 100%);
+  background-blend-mode: overlay, normal;
 }
 
 .adm-login__card {
@@ -138,9 +135,9 @@
   justify-content: space-between;
   gap: 12px;
   padding: 12px 20px;
-  background: var(--sv-maroon-900);
-  color: var(--sv-cream-50);
-  border-bottom: 1.5px solid var(--sv-gold-500);
+  background: var(--sv-obsidian-900);
+  color: var(--sv-ivory-50);
+  border-bottom: 1px solid rgba(184, 151, 104, 0.35);
 }
 .adm-topbar__brand { display: flex; align-items: center; gap: 10px; }
 .adm-topbar__brand img { border-radius: 50%; border: 1px solid var(--sv-gold-400); }

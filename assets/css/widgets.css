@@ -88,7 +88,7 @@
   }
 }
 
-/* Icon-Only Circular AI Bot Launcher */
+/* Icon-Only Circular AI Bot Launcher (Warm Walnut-Bronze Gradient) */
 .sv-bot__launcher {
   position: relative;
   display: inline-flex;
@@ -98,10 +98,10 @@
   height: 52px;
   padding: 0;
   border-radius: 50%;
-  background: linear-gradient(135deg, #5C151A 0%, #7A1E24 100%);
-  color: var(--sv-cream-50);
-  border: 1.5px solid var(--sv-gold-500);
-  box-shadow: 0 10px 26px rgba(59, 16, 18, 0.38);
+  background: linear-gradient(135deg, #4A382E 0%, #2D211B 100%);
+  color: var(--sv-ivory-50);
+  border: 1.5px solid var(--sv-sand-400);
+  box-shadow: 0 10px 26px rgba(45, 33, 27, 0.34);
   cursor: pointer;
   transition: transform var(--duration-fast) var(--ease-calm),
               box-shadow var(--duration-fast) var(--ease-calm);
@@ -185,9 +185,9 @@
   justify-content: space-between;
   gap: 10px;
   padding: 12px 16px;
-  background: linear-gradient(135deg, #5C151A 0%, #7A1E24 100%);
-  border-bottom: 1px solid var(--sv-gold-500);
-  color: var(--sv-cream-50);
+  background: linear-gradient(135deg, #3A2C24 0%, #271E19 100%);
+  border-bottom: 1px solid rgba(216, 185, 130, 0.35);
+  color: var(--sv-ivory-50);
 }
 
 .sv-bot__brand {

@@ -1,387 +1,101 @@
 /* ==========================================================================
-   Shivam Vastu (शिवम् वास्तु) — Multi-Device Responsive Optimization
-   Tuned across 4 tiers:
-     - Mobile:   320px – 639px   (iPhone SE / Android / 375px–430px)
-     - Tablet:   640px – 1023px  (iPad portrait / mini / 768px–834px)
-     - Laptop:   1024px – 1439px (1024px, 1280px, 1366px)
-     - Desktop:  1440px+         (1440px, 1600px, 1920px+)
+   Shivam Vastu — Multi-Device Responsive Optimization (Mobile/Tab/Laptop/Desktop)
    ========================================================================== */
 
-/* Use clip instead of hidden so position: sticky always works reliably */
-html,
-body {
-  overflow-x: clip;
-}
+html, body { overflow-x: clip; }
+input, select, textarea { font-size: max(16px, 1rem); }
+@media (min-width: 1024px) { input, select, textarea { font-size: 0.95rem; } }
 
-/* Safe fluid padding across every viewport */
-.container {
-  padding-inline: clamp(1rem, 3.2vw, 2.5rem);
-}
-
-/* Prevent iOS Safari auto-zoom on form inputs & enforce comfortable tap size */
-input,
-select,
-textarea {
-  font-size: max(16px, 1rem);
-}
-
-@media (min-width: 1024px) {
-  input,
-  select,
-  textarea {
-    font-size: 0.95rem;
-  }
-}
-
-.compare-wrap {
-  -webkit-overflow-scrolling: touch;
-}
-
-/* ==========================================================================
-   1. MOBILE (≤ 639px)
-   ========================================================================== */
+/* Mobile (<= 639px) */
 @media (max-width: 639px) {
-  :root {
-    --header-height: 66px;
-    --mobile-dock-height: 64px;
-  }
-
-  .brand-lockup__mark {
-    width: 40px;
-    height: 40px;
-  }
-
-  .brand-lockup__hindi {
-    font-size: 1.05rem;
-  }
-
-  .section {
-    padding-block: var(--space-12);
-  }
-
-  .section-header {
-    margin-bottom: var(--space-8);
-  }
-
-  h1 {
-    font-size: clamp(2rem, 8.6vw, 2.55rem);
-  }
-
-  h2 {
-    font-size: clamp(1.65rem, 6.6vw, 2.1rem);
-  }
+  :root { --header-height: 66px; --announce-height: 34px; }
+  .announce-bar__text { font-size: 0.68rem; }
+  .brand-lockup__mark { width: 38px; height: 38px; }
+  .brand-lockup__name { font-size: 1.05rem; }
+  .brand-lockup__tag { font-size: 0.56rem; }
 
   .hero {
     min-height: auto;
-    padding-block: var(--space-10) var(--space-12);
+    padding-top: calc(var(--header-height) + 2.2rem);
+    padding-bottom: 4.75rem;
     text-align: center;
   }
+  .hero .eyebrow { justify-content: center; }
+  .hero .eyebrow::before { display: none; }
+  .hero__divider { margin-inline: auto; }
+  .hero__lead { margin-inline: auto; }
+  .hero .btn-row { flex-direction: column; align-items: stretch; }
+  .hero .btn-row .btn, .section .btn-row .btn { width: 100%; white-space: normal; text-align: center; }
+  .logo-medallion { width: min(220px, 64vw); padding: 9px; }
 
-  .hero .eyebrow--left {
-    justify-content: center;
-    text-align: center;
-    max-width: 92%;
-  }
+  .hero__stats { grid-template-columns: 1fr 1fr; gap: 16px 12px; text-align: left; }
+  .hero-stat { gap: 10px; }
+  .hero-stat__icon { width: 34px; height: 34px; }
+  .hero-stat__val { font-size: 1.25rem; }
 
-  .hero .eyebrow--left::before,
-  .hero .eyebrow--left::after {
-    display: none;
-  }
+  .floating-trust { margin-top: -38px; }
+  .floating-trust__card { border-radius: 18px; gap: 20px 10px; padding: 20px 12px; }
+  .floating-trust__item { padding-inline: 6px; }
 
-  .hero__lead {
-    margin-inline: auto;
-    margin-bottom: var(--space-6);
-  }
+  .section-head-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .tile-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .cat-tile__meta { padding: 14px 12px; }
+  .cat-tile__title { font-size: 0.74rem; }
 
-  .hero .btn-row {
-    justify-content: center;
-    flex-direction: column;
-    align-items: stretch;
-  }
+  .dark-showcase { border-radius: 20px; padding: 24px 18px; }
+  .contact-panel { border-radius: 20px; padding: 24px 18px; }
 
-  .hero .btn-row .btn,
-  .section .btn-row .btn {
-    width: 100%;
-    white-space: normal;
-    text-align: center;
-  }
+  .city-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .footer-bottom { flex-direction: column; align-items: center; text-align: center; }
+  .filter-btn { min-height: 44px; }
 
-  .logo-medallion {
-    width: min(230px, 68vw);
-    padding: 8px;
-  }
-
-  .page-hero {
-    padding-block: var(--space-10) var(--space-8);
-  }
-
-  .card__body,
-  .step-card,
-  .quote-card,
-  .form-card {
-    padding: var(--space-5);
-  }
-
-  .quote-card__mark {
-    font-size: 2.8rem;
-  }
-
-  .trust-strip__grid {
-    gap: var(--space-4) var(--space-3);
-  }
-
-  .trust-strip__value {
-    font-size: 1.28rem;
-  }
-
-  .city-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-3);
-  }
-
-  .city-pill {
-    padding: var(--space-4);
-  }
-
-  .city-pill__name {
-    font-size: 1.2rem;
-  }
-
-  /* Icon-only Floating WhatsApp + AI Bot stacked cleanly in bottom-right on mobile */
-  .floating-wa {
-    right: 14px;
-    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-    width: 50px;
-    height: 50px;
-    padding: 0;
-  }
-
-  .sv-bot {
-    right: 14px;
-    bottom: calc(78px + env(safe-area-inset-bottom, 0px));
-  }
-
-  .sv-bot__launcher {
-    width: 50px;
-    height: 50px;
-    padding: 0;
-  }
-
-  .sv-bot__launcher-avatar {
-    width: 42px;
-    height: 42px;
-  }
-
-  .sv-bot__panel {
-    width: calc(100vw - 24px);
-    height: min(500px, calc(100svh - var(--header-height) - 96px));
-  }
-
-  body {
-    padding-bottom: 0;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-    text-align: center;
-    align-items: center;
-  }
-
-  /* Comfortable touch targets for filter buttons & dropdown links */
-  .filter-btn {
-    min-height: 44px;
-    padding-inline: 1rem;
-  }
+  /* Icon-only Floating WhatsApp + AI Bot stacked cleanly bottom-right */
+  .floating-wa { right: 14px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 50px; height: 50px; padding: 0; }
+  .sv-bot { right: 14px; bottom: calc(78px + env(safe-area-inset-bottom, 0px)); }
+  .sv-bot__launcher { width: 50px; height: 50px; padding: 0; }
+  .sv-bot__launcher-avatar { width: 42px; height: 42px; }
+  .sv-bot__panel { width: calc(100vw - 24px); height: min(500px, calc(100svh - var(--header-height) - 96px)); }
 }
 
-/* Very compact phones (≤ 360px) */
 @media (max-width: 360px) {
-  .city-grid {
-    grid-template-columns: 1fr;
-  }
+  .city-grid, .tile-grid { grid-template-columns: 1fr; }
 }
 
-/* ==========================================================================
-   2. TABLET (640px – 1023px)
-   ========================================================================== */
+/* Tablet (640px - 1023px) */
 @media (min-width: 640px) and (max-width: 1023px) {
-  .hero {
-    min-height: auto;
-    padding-block: var(--space-12) var(--space-16);
-    text-align: center;
-  }
-
-  .hero .eyebrow--left {
-    justify-content: center;
-    text-align: center;
-    max-width: 92%;
-  }
-
-  .hero .eyebrow--left::before,
-  .hero .eyebrow--left::after {
-    display: none;
-  }
-
-  .hero__lead {
-    margin-inline: auto;
-  }
-
-  .hero .btn-row {
-    justify-content: center;
-  }
-
-  .logo-medallion {
-    width: min(280px, 44vw);
-  }
-
-  /* Keep 2 columns balanced on tablet so cards never feel squished */
-  .grid--3,
-  .grid--4 {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .city-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .split {
-    grid-template-columns: 1fr;
-    gap: var(--space-10);
-  }
-
-  .split > .arch-frame {
-    max-width: 480px;
-    margin-inline: auto;
-    width: 100%;
-  }
+  .hero { min-height: auto; padding-top: calc(var(--header-height) + 3rem); padding-bottom: 5.5rem; text-align: center; }
+  .hero .eyebrow { justify-content: center; }
+  .hero .eyebrow::before { display: none; }
+  .hero__divider { margin-inline: auto; }
+  .hero__lead { margin-inline: auto; }
+  .hero .btn-row { justify-content: center; }
+  .hero__stats { text-align: left; }
+  .logo-medallion { width: min(260px, 40vw); }
+  .split { grid-template-columns: 1fr; gap: 36px; }
+  .split > .arch-frame { max-width: 440px; margin-inline: auto; width: 100%; }
+  .city-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-/* ==========================================================================
-   3. LAPTOP (1024px – 1439px)
-   Careful header spacing & balanced quote/process columns at 1024–1366px
-   ========================================================================== */
+/* Laptop (1024px - 1199px): clean drawer prevents header crowding */
 @media (min-width: 1024px) and (max-width: 1199px) {
-  /* Use clean drawer nav up to 1199px so 8 nav items + buttons never crowd or wrap */
-  .desktop-nav,
-  .header-actions {
-    display: none;
-  }
-
-  .menu-toggle {
-    display: inline-flex;
-  }
-
-  /* Avoid ultra-narrow 4-column testimonials at 1024px–1199px */
-  .grid--4 {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .sv-bot__panel {
-    height: min(500px, calc(100svh - 140px));
-  }
+  .desktop-nav, .header-actions { display: none; }
+  .menu-toggle { display: inline-flex; }
+  .grid--4 { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (min-width: 1200px) and (max-width: 1365px) {
-  .desktop-nav,
-  .header-actions {
-    display: flex;
-  }
-
-  .menu-toggle {
-    display: none;
-  }
-
-  .site-header__inner {
-    gap: 0.75rem;
-    padding-inline: 1rem;
-  }
-
-  .nav-link {
-    padding: 0.5rem 0.48rem;
-    font-size: 0.81rem;
-  }
-
-  .header-actions .btn--sm {
-    min-height: 36px;
-    padding: 0.4rem 0.72rem;
-    font-size: 0.8rem;
-  }
-
-  /* Keep 4-col testimonials comfortably readable */
-  .quote-card {
-    padding: var(--space-6);
-  }
-
-  .sv-bot__panel {
-    height: min(510px, calc(100svh - 135px));
-  }
+  .nav-link { padding: 0.5rem 0.55rem; font-size: 0.7rem; }
+  .quote-card { padding: 22px 20px; }
 }
 
-/* Short laptop heights (e.g., 1366×768 or 1280×720) */
 @media (min-width: 1024px) and (max-height: 780px) {
-  .hero {
-    min-height: min(620px, calc(100svh - var(--header-height)));
-    padding-block: var(--space-8) var(--space-10);
-  }
-
-  .logo-medallion {
-    width: min(290px, 34vw);
-  }
-
-  .sv-bot__panel {
-    height: min(460px, calc(100svh - 128px));
-  }
+  .hero { min-height: min(640px, 92svh); padding-top: calc(var(--header-height) + 2rem); padding-bottom: 4.5rem; }
+  .sv-bot__panel { height: min(460px, calc(100svh - 130px)); }
 }
 
-/* ==========================================================================
-   4. LARGE DESKTOP & WIDESCREEN (1440px+)
-   ========================================================================== */
+/* Large Desktop (1440px+) */
 @media (min-width: 1440px) {
-  :root {
-    --container-max: 1320px;
-  }
-
-  .site-header__inner {
-    max-width: 1460px;
-    padding-inline: var(--space-8);
-  }
-
-  .nav-link {
-    padding: 0.58rem 0.85rem;
-    font-size: 0.9rem;
-  }
-
-  .hero {
-    min-height: min(820px, 84vh);
-  }
-
-  .logo-medallion {
-    width: 360px;
-  }
-
-  .city-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (min-width: 1800px) {
-  :root {
-    --container-max: 1440px;
-  }
-
-  .section {
-    padding-block: var(--space-24);
-  }
-}
-
-/* Keep sticky Admin & Form usability clean on desktop widths */
-@media (min-width: 1024px) {
-  .split--sticky > :last-child {
-    position: sticky;
-    top: calc(var(--header-height) + 24px);
-  }
+  :root { --container-max: 1340px; }
+  .logo-medallion { width: 340px; }
+  .city-grid { grid-template-columns: repeat(3, 1fr); }
 }

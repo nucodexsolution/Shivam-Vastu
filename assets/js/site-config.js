@@ -1,4 +1,4 @@
-/* Auto-generated from config/site-config.json by build.ps1. Do not edit directly. */
+/* Auto-generated from config/site-config.json */
 window.SHIVAM_VASTU_CONFIG = {
     "brandName":  "Shivam Vastu",
     "whatsappNumber":  "919326593788",
