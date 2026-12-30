@@ -116,8 +116,8 @@ function Build-BreadcrumbLd($crumbs) {
 function Build-FaqLd($faqs) {
   if (-not $faqs -or $faqs.Count -eq 0) { return $null }
   $entities = @($faqs | ForEach-Object {
-    [ordered]@{ "@type" = "Question"; "name" = $_.q; "acceptedAnswer" = [ordered]@{ "@type" = "Answer"; "text" = $_.a } }
-  })
+      [ordered]@{ "@type" = "Question"; "name" = $_.q; "acceptedAnswer" = [ordered]@{ "@type" = "Answer"; "text" = $_.a } }
+    })
   return ([ordered]@{ "@context" = "https://schema.org"; "@type" = "FAQPage"; "mainEntity" = $entities } | ConvertTo-Json -Depth 6 -Compress)
 }
 
@@ -126,17 +126,17 @@ function Build-Header($activePath) {
   $headerClass = if ($isHome) { "site-header site-header--overlay" } else { "site-header" }
 
   $vastuDd = ($content.vastuServices | ForEach-Object {
-    "<li><a href=`"/vastu-shastra/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
-  }) -join "`n            "
+      "<li><a href=`"/vastu-shastra/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
+    }) -join "`n            "
   $archDd = ($content.architectureServices | ForEach-Object {
-    "<li><a href=`"/architecture/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
-  }) -join "`n            "
+      "<li><a href=`"/architecture/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
+    }) -join "`n            "
   $vastuMobile = ($content.vastuServices | ForEach-Object {
-    "<li><a href=`"/vastu-shastra/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
-  }) -join "`n            "
+      "<li><a href=`"/vastu-shastra/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
+    }) -join "`n            "
   $archMobile = ($content.architectureServices | ForEach-Object {
-    "<li><a href=`"/architecture/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
-  }) -join "`n            "
+      "<li><a href=`"/architecture/$($_.slug)/`">$(Escape-Html $_.title)</a></li>"
+    }) -join "`n            "
 
   function Aria-Current($p) {
     if ($activePath -eq $p) { return ' aria-current="page"' }
@@ -239,8 +239,8 @@ function Build-Header($activePath) {
 
 function Build-Footer($waMessage) {
   $cityLinks = ($cities | ForEach-Object {
-    "<li><a href=`"/vastu-consultant-in/$($_.slug)/`">Vastu Consultant in $(Escape-Html $_.name)</a></li>"
-  }) -join "`n          "
+      "<li><a href=`"/vastu-consultant-in/$($_.slug)/`">Vastu Consultant in $(Escape-Html $_.name)</a></li>"
+    }) -join "`n          "
   $waHref = Build-WaHref $waMessage
   return @"
   <footer class="site-footer">
@@ -325,9 +325,9 @@ function Build-FinalCta($heading, $copy, $waMsg) {
 
 function Build-PageHero($eyebrow, $h1, $lead, $crumbs) {
   $crumbItems = ($crumbs | ForEach-Object {
-    if ($_.url) { "<li><a href=`"$($_.url)`">$(Escape-Html $_.label)</a></li>" }
-    else { "<li aria-current=`"page`">$(Escape-Html $_.label)</li>" }
-  }) -join "`n        "
+      if ($_.url) { "<li><a href=`"$($_.url)`">$(Escape-Html $_.label)</a></li>" }
+      else { "<li aria-current=`"page`">$(Escape-Html $_.label)</li>" }
+    }) -join "`n        "
   return @"
   <section class="page-hero">
     <div class="container">
@@ -343,8 +343,8 @@ function Build-PageHero($eyebrow, $h1, $lead, $crumbs) {
 function Build-FaqHtml($faqs) {
   if (-not $faqs -or $faqs.Count -eq 0) { return "" }
   $items = ($faqs | ForEach-Object {
-    "<details class=`"faq-item`"><summary>$(Escape-Html $_.q)</summary><p>$(Escape-Html $_.a)</p></details>"
-  }) -join "`n        "
+      "<details class=`"faq-item`"><summary>$(Escape-Html $_.q)</summary><p>$(Escape-Html $_.a)</p></details>"
+    }) -join "`n        "
   return @"
   <section class="section surface-linen">
     <div class="container container--narrow">
@@ -397,12 +397,12 @@ function Render-Page($routePath, $title, $description, $bodyHtml, $extraJsonLd, 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=11">
-  <link rel="stylesheet" href="/assets/css/main.css?v=11">
-  <link rel="stylesheet" href="/assets/css/motion.css?v=11">
-  <link rel="stylesheet" href="/assets/css/widgets.css?v=11">
-  <link rel="stylesheet" href="/assets/css/translate.css?v=11">
-  <link rel="stylesheet" href="/assets/css/responsive.css?v=11">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=13">
+  <link rel="stylesheet" href="/assets/css/main.css?v=13">
+  <link rel="stylesheet" href="/assets/css/motion.css?v=13">
+  <link rel="stylesheet" href="/assets/css/widgets.css?v=13">
+  <link rel="stylesheet" href="/assets/css/translate.css?v=13">
+  <link rel="stylesheet" href="/assets/css/responsive.css?v=13">
 
   <script type="application/ld+json">$localSchema</script>$extraLdTag
 </head>
@@ -412,10 +412,10 @@ $(Build-Header $routePath)
 $bodyHtml
   </main>
 $(Build-Footer $wa)
-  <script src="/assets/js/site-config.js?v=11" defer></script>
-  <script src="/assets/js/main.js?v=11" defer></script>
-  <script src="/assets/js/ai-bot.js?v=11" defer></script>
-  <script src="/assets/js/translate.js?v=11" defer></script>
+  <script src="/assets/js/site-config.js?v=13" defer></script>
+  <script src="/assets/js/main.js?v=13" defer></script>
+  <script src="/assets/js/ai-bot.js?v=13" defer></script>
+  <script src="/assets/js/translate.js?v=13" defer></script>
 </body>
 </html>
 "@
@@ -425,19 +425,19 @@ $(Build-Footer $wa)
 
 # Reusable fragments
 $processHtml = ($content.processSteps | ForEach-Object {
-  "<article class=`"step-card reveal`"><span class=`"step-card__num`">$(Escape-Html $_.number)</span><h3>$(Escape-Html $_.title)</h3><p style=`"color:var(--text-secondary);font-size:0.93rem;margin:0;`">$(Escape-Html $_.desc)</p></article>"
-}) -join "`n        "
+    "<article class=`"step-card reveal`"><span class=`"step-card__num`">$(Escape-Html $_.number)</span><h3>$(Escape-Html $_.title)</h3><p style=`"color:var(--text-secondary);font-size:0.93rem;margin:0;`">$(Escape-Html $_.desc)</p></article>"
+  }) -join "`n        "
 
 $testimonialsHtml = ($content.testimonials | ForEach-Object {
-  "<article class=`"quote-card reveal`"><span class=`"quote-card__mark`" aria-hidden=`"true`">&ldquo;</span><blockquote>$(Escape-Html $_.quote)</blockquote><div class=`"quote-card__author`">$(Escape-Html $_.author)</div><div class=`"quote-card__meta`">$(Escape-Html $_.role) &middot; $(Escape-Html $_.location)</div></article>"
-}) -join "`n        "
+    "<article class=`"quote-card reveal`"><span class=`"quote-card__mark`" aria-hidden=`"true`">&ldquo;</span><blockquote>$(Escape-Html $_.quote)</blockquote><div class=`"quote-card__author`">$(Escape-Html $_.author)</div><div class=`"quote-card__meta`">$(Escape-Html $_.role) &middot; $(Escape-Html $_.location)</div></article>"
+  }) -join "`n        "
 
 $cityCardsHtml = ($cities | ForEach-Object {
-  "<a class=`"city-pill reveal`" href=`"/vastu-consultant-in/$($_.slug)/`"><span class=`"city-pill__name`">$(Escape-Html $_.name)</span><span class=`"city-pill__state`">$(Escape-Html $_.state)</span></a>"
-}) -join "`n        "
+    "<a class=`"city-pill reveal`" href=`"/vastu-consultant-in/$($_.slug)/`"><span class=`"city-pill__name`">$(Escape-Html $_.name)</span><span class=`"city-pill__state`">$(Escape-Html $_.state)</span></a>"
+  }) -join "`n        "
 
 $featuredProjectsHtml = ($content.projects | Select-Object -First 3 | ForEach-Object {
-  @"
+    @"
         <article class="card reveal">
           <div class="card__media">
             <img src="$($_.image)" alt="$(Escape-Attr $_.imageAlt)" width="800" height="600" loading="lazy">
@@ -449,64 +449,28 @@ $featuredProjectsHtml = ($content.projects | Select-Object -First 3 | ForEach-Ob
           </div>
         </article>
 "@
-}) -join "`n"
+  }) -join "`n"
 
 # ==========================================================================
 # 1. HOME PAGE (/) — ARCHEVO + DECOR + GAURIK Modern Luxury Architecture
 # ==========================================================================
 $homeBody = @"
-  <section class="hero" data-hero-slider>
-    <div class="hero__slides" aria-hidden="true">
-      <img class="hero__bg is-active" data-hero-slide src="/assets/images/hero-courtyard.jpg" alt="Sunlit Indian heritage courtyard seen through a warm arch" width="1600" height="900" fetchpriority="high">
-      <img class="hero__bg" data-hero-slide src="/assets/images/project-villa.jpg" alt="Contemporary Vastu-compliant Indian courtyard villa" width="1600" height="900" loading="lazy">
-      <img class="hero__bg" data-hero-slide src="/assets/images/project-interior.jpg" alt="Calm modern cream limewash living room interior" width="1600" height="900" loading="lazy">
-    </div>
+  <section class="hero">
+    <img class="hero__bg" src="/assets/images/hero-courtyard.jpg" alt="Sunlit Indian heritage courtyard seen through a warm arch" width="1600" height="900" fetchpriority="high">
     <div class="hero__overlay" aria-hidden="true"></div>
 
     <div class="container hero__main">
-      <div class="hero__split">
-        <div class="hero__copy hero__slide-copy" data-hero-copy>
-          <div class="hero__seal">
-            <img src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu emblem" width="32" height="32">
-            <span data-hero-seal>Trusted Vastu Shastra Consultant &amp; B.Arch Studio</span>
-          </div>
-          <h1 class="hero__title" data-hero-title>Vastu Consultant<span class="hero__line-muted">for Harmonious Living.</span></h1>
-          <div class="hero__divider" aria-hidden="true"></div>
-          <p class="hero__lead" data-hero-lead>Led by Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch), Shivam Vastu brings four decades of Vedic heritage into calm, non-demolition Vastu consultancy.</p>
-          <div class="btn-row">
-            <a class="btn btn--gold" href="/contact/?service=vastu"><span>Book Consultation</span>$IconArrowUpRight</a>
-            <a class="btn btn--outline-gold" href="/projects/">Explore Projects</a>
-          </div>
+      <div class="hero__copy">
+        <div class="hero__seal">
+          <img src="/assets/images/shivam-vastu-mark.png" alt="Shivam Vastu emblem" width="32" height="32">
+          <span>Trusted Vastu Shastra Consultant &amp; B.Arch Studio</span>
         </div>
-
-        <div class="hero__cards" role="group" aria-label="Featured studio highlights">
-          <button type="button" class="hero-card is-active" data-hero-card aria-pressed="true">
-            <img class="hero-card__thumb" src="/assets/images/service-vastu.jpg" alt="Vastu Shastra" width="56" height="56">
-            <span>
-              <span class="hero-card__num">01 &middot; Vastu Shastra</span>
-              <span class="hero-card__title">Vastu Consultancy</span>
-              <span class="hero-card__sub">Homes, Offices &amp; Remedies</span>
-            </span>
-            <span class="hero-card__bar" aria-hidden="true"></span>
-          </button>
-          <button type="button" class="hero-card" data-hero-card aria-pressed="false">
-            <img class="hero-card__thumb" src="/assets/images/project-villa.jpg" alt="Vastu + Architecture" width="56" height="56">
-            <span>
-              <span class="hero-card__num">02 &middot; Signature Offer</span>
-              <span class="hero-card__title">Vastu + Architecture</span>
-              <span class="hero-card__sub">One Unified Blueprint</span>
-            </span>
-            <span class="hero-card__bar" aria-hidden="true"></span>
-          </button>
-          <button type="button" class="hero-card" data-hero-card aria-pressed="false">
-            <img class="hero-card__thumb" src="/assets/images/project-interior.jpg" alt="Calm Interiors" width="56" height="56">
-            <span>
-              <span class="hero-card__num">03 &middot; Design &amp; Review</span>
-              <span class="hero-card__title">Interiors &amp; Plan Review</span>
-              <span class="hero-card__sub">Nashik, Mumbai, Pune &amp; Online</span>
-            </span>
-            <span class="hero-card__bar" aria-hidden="true"></span>
-          </button>
+        <h1 class="hero__title">Vastu Consultant<span class="hero__line-muted">for Harmonious Living.</span></h1>
+        <div class="hero__divider" aria-hidden="true"></div>
+        <p class="hero__lead">Led by Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch), Shivam Vastu brings four decades of Vedic heritage into calm, non-demolition Vastu consultancy and modern home design.</p>
+        <div class="btn-row">
+          <a class="btn btn--gold" href="/contact/?service=vastu"><span>Book Consultation</span>$IconArrowUpRight</a>
+          <a class="btn btn--outline-gold" href="/projects/">Explore Projects</a>
         </div>
       </div>
 
@@ -695,7 +659,7 @@ Render-Page "/" "Shivam Vastu | Trusted Vastu Shastra Consultant & Architect | N
 # 2. VASTU SHASTRA OVERVIEW + 6 SUBPAGES
 # ==========================================================================
 $vastuCards = ($content.vastuServices | ForEach-Object {
-  @"
+    @"
         <article class="card reveal">
           <div class="card__media"><img src="$($_.image)" alt="$(Escape-Attr $_.imageAlt)" width="800" height="600" loading="lazy"></div>
           <div class="card__body">
@@ -706,14 +670,14 @@ $vastuCards = ($content.vastuServices | ForEach-Object {
           </div>
         </article>
 "@
-}) -join "`n"
+  }) -join "`n"
 
 $vastuOverviewBody = @"
 $(Build-PageHero "Service Line 01" "Vastu Shastra Consultancy" "Calm, practical Vastu planning for homes, offices, factories, and land — grounded in accurate directional mapping." @(@{label="Home";url="/"},@{label="Vastu Shastra"}))
   <section class="section surface-cream"><div class="container"><div class="grid grid--3">$vastuCards</div></div></section>
 $(Build-FinalCta "Need a Practical Vastu Evaluation?" "Whether buying a plot, reviewing a flat, or seeking non-demolition remedies, we begin with calm clarity." "Namaste Shivam Vastu, I would like to enquire about Vastu Shastra consultancy.")
 "@
-Render-Page "/vastu-shastra/" "Vastu Shastra Consultant & Planning Services | Shivam Vastu" "Residential, commercial, industrial Vastu consultancy, plot analysis, online reviews, and remedies without demolition by Shivam Vastu." $vastuOverviewBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Vastu Shastra";url="/vastu-shastra/"})) "Namaste Shivam Vastu, I would like to enquire about Vastu Shastra services." "/assets/images/service-vastu.jpg"
+Render-Page "/vastu-shastra/" "Vastu Shastra Consultant & Planning Services | Shivam Vastu" "Residential, commercial, industrial Vastu consultancy, plot analysis, online reviews, and remedies without demolition by Shivam Vastu." $vastuOverviewBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Vastu Shastra"; url = "/vastu-shastra/" })) "Namaste Shivam Vastu, I would like to enquire about Vastu Shastra services." "/assets/images/service-vastu.jpg"
 
 foreach ($svc in $content.vastuServices) {
   $delivHtml = ($svc.deliverables | ForEach-Object { "<li>$IconCheck<span>$(Escape-Html $_)</span></li>" }) -join "`n            "
@@ -745,14 +709,14 @@ $(Build-PageHero "Vastu Shastra" $svc.title $svc.shortDesc @(@{label="Home";url=
 $(Build-FaqHtml $svc.faqs)
 $(Build-FinalCta "Discuss Your $($svc.title) Requirement" "Share your floor plan or property details for a structured consultation with Vishwesh Muley." $waMsg)
 "@
-  Render-Page "/vastu-shastra/$($svc.slug)/" $svc.metaTitle $svc.metaDescription $svcBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Vastu Shastra";url="/vastu-shastra/"},@{label=$svc.title;url="/vastu-shastra/$($svc.slug)/"})) $waMsg $svc.image
+  Render-Page "/vastu-shastra/$($svc.slug)/" $svc.metaTitle $svc.metaDescription $svcBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Vastu Shastra"; url = "/vastu-shastra/" }, @{label = $svc.title; url = "/vastu-shastra/$($svc.slug)/" })) $waMsg $svc.image
 }
 
 # ==========================================================================
 # 3. ARCHITECTURE OVERVIEW + 6 SUBPAGES
 # ==========================================================================
 $archCards = ($content.architectureServices | ForEach-Object {
-  @"
+    @"
         <article class="card reveal">
           <div class="card__media"><img src="$($_.image)" alt="$(Escape-Attr $_.imageAlt)" width="800" height="600" loading="lazy"></div>
           <div class="card__body">
@@ -763,14 +727,14 @@ $archCards = ($content.architectureServices | ForEach-Object {
           </div>
         </article>
 "@
-}) -join "`n"
+  }) -join "`n"
 
 $archOverviewBody = @"
 $(Build-PageHero "Service Line 02" "Architecture Services" "Formal B.Arch architectural design balancing daylight, cross-ventilation, structural discipline, timeless elevations, and seamless Vastu harmony." @(@{label="Home";url="/"},@{label="Architecture"}))
   <section class="section surface-cream"><div class="container"><div class="grid grid--3">$archCards</div></div></section>
 $(Build-FinalCta "Starting a New Build or Renovation?" "Partner with Architect Vagishwari Muley (B.Arch) and Vastutadnya Vishwesh Muley from Day One." "Namaste Shivam Vastu, I would like to start an architecture project.")
 "@
-Render-Page "/architecture/" "Architecture Services by B.Arch Architect | Shivam Vastu" "Residential architecture, Vastu-compliant house design, interior design, commercial architecture, floor plan reviews, and elevation renovations." $archOverviewBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Architecture";url="/architecture/"})) "Namaste Shivam Vastu, I would like to enquire about Architecture services." "/assets/images/service-architecture.jpg"
+Render-Page "/architecture/" "Architecture Services by B.Arch Architect | Shivam Vastu" "Residential architecture, Vastu-compliant house design, interior design, commercial architecture, floor plan reviews, and elevation renovations." $archOverviewBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Architecture"; url = "/architecture/" })) "Namaste Shivam Vastu, I would like to enquire about Architecture services." "/assets/images/service-architecture.jpg"
 
 foreach ($svc in $content.architectureServices) {
   $delivHtml = ($svc.deliverables | ForEach-Object { "<li>$IconCheck<span>$(Escape-Html $_)</span></li>" }) -join "`n            "
@@ -802,15 +766,15 @@ $(Build-PageHero "Architecture" $svc.title $svc.shortDesc @(@{label="Home";url="
 $(Build-FaqHtml $svc.faqs)
 $(Build-FinalCta "Let Us Craft Your $($svc.title)" "Reach out with your plot size, city, and brief so we can outline scope and schedule." $waMsg)
 "@
-  Render-Page "/architecture/$($svc.slug)/" $svc.metaTitle $svc.metaDescription $svcBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Architecture";url="/architecture/"},@{label=$svc.title;url="/architecture/$($svc.slug)/"})) $waMsg $svc.image
+  Render-Page "/architecture/$($svc.slug)/" $svc.metaTitle $svc.metaDescription $svcBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Architecture"; url = "/architecture/" }, @{label = $svc.title; url = "/architecture/$($svc.slug)/" })) $waMsg $svc.image
 }
 
 # ==========================================================================
 # 4. VASTU + ARCHITECTURE (/vastu-architecture/)
 # ==========================================================================
 $compareRows = ($content.combinedComparison | ForEach-Object {
-  "<tr><th scope=`"row`">$(Escape-Html $_.aspect)</th><td>$(Escape-Html $_.separate)</td><td class=`"is-highlight`">$(Escape-Html $_.integrated)</td></tr>"
-}) -join "`n            "
+    "<tr><th scope=`"row`">$(Escape-Html $_.aspect)</th><td>$(Escape-Html $_.separate)</td><td class=`"is-highlight`">$(Escape-Html $_.integrated)</td></tr>"
+  }) -join "`n            "
 
 $combinedBody = @"
 $(Build-PageHero "Signature Offer" "Vastu + Architecture" "Work directly with Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch) from your very first sketch." @(@{label="Home";url="/"},@{label="Vastu + Architecture"}))
@@ -852,13 +816,13 @@ $(Build-PageHero "Signature Offer" "Vastu + Architecture" "Work directly with Va
   </section>
 $(Build-FinalCta "Design Your Home Once — Design It Right" "Combine B.Arch craftsmanship with authentic Vastu Shastra clarity from Day One." "Namaste Shivam Vastu, I am interested in the combined Vastu + Architecture package.")
 "@
-Render-Page "/vastu-architecture/" "Architect and Vastu Consultant | Vastu + Architecture | Shivam Vastu" "Work with one B.Arch architect and Vastu Shastra consultant from Day One. Integrated Vastu-compliant house design with zero conflicting revisions." $combinedBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Vastu + Architecture";url="/vastu-architecture/"})) "Namaste Shivam Vastu, I am interested in your combined Vastu + Architecture service." "/assets/images/project-villa.jpg"
+Render-Page "/vastu-architecture/" "Architect and Vastu Consultant | Vastu + Architecture | Shivam Vastu" "Work with one B.Arch architect and Vastu Shastra consultant from Day One. Integrated Vastu-compliant house design with zero conflicting revisions." $combinedBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Vastu + Architecture"; url = "/vastu-architecture/" })) "Namaste Shivam Vastu, I am interested in your combined Vastu + Architecture service." "/assets/images/project-villa.jpg"
 
 # ==========================================================================
 # 5. PROJECTS (/projects/)
 # ==========================================================================
 $projectCards = ($content.projects | ForEach-Object {
-  @"
+    @"
         <article class="card reveal" data-category="$($_.category)">
           <div class="card__media"><img src="$($_.image)" alt="$(Escape-Attr $_.imageAlt)" width="800" height="600" loading="lazy"></div>
           <div class="card__body">
@@ -869,7 +833,7 @@ $projectCards = ($content.projects | ForEach-Object {
           </div>
         </article>
 "@
-}) -join "`n"
+  }) -join "`n"
 
 $projectsBody = @"
 $(Build-PageHero "Portfolio" "Selected Projects" "Filter through sample Vastu Shastra audits, architectural commissions, and integrated Vastu + Architecture concepts." @(@{label="Home";url="/"},@{label="Projects"}))
@@ -888,14 +852,14 @@ $(Build-PageHero "Portfolio" "Selected Projects" "Filter through sample Vastu Sh
   </section>
 $(Build-FinalCta "Envisioning Your Own Residence or Office?" "Share your brief and let us create a space tailored to your plot, lifestyle, and goals." "Namaste Shivam Vastu, I explored your projects portfolio and would like to discuss my project.")
 "@
-Render-Page "/projects/" "Vastu & Architecture Portfolio Projects | Shivam Vastu" "Explore Shivam Vastu portfolio projects spanning residential Vastu consultancy, B.Arch architecture, interiors, elevations, and integrated designs." $projectsBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Projects";url="/projects/"})) "Namaste Shivam Vastu, I would like to discuss a project similar to your portfolio." "/assets/images/project-villa.jpg"
+Render-Page "/projects/" "Vastu & Architecture Portfolio Projects | Shivam Vastu" "Explore Shivam Vastu portfolio projects spanning residential Vastu consultancy, B.Arch architecture, interiors, elevations, and integrated designs." $projectsBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Projects"; url = "/projects/" })) "Namaste Shivam Vastu, I would like to discuss a project similar to your portfolio." "/assets/images/project-villa.jpg"
 
 # ==========================================================================
 # 6. BLOG / JOURNAL (/blog/ + 3 articles)
 # ==========================================================================
 $blogCards = ($content.blogPosts | ForEach-Object {
-  $catSlug = ($_.category.ToLower() -replace '[^a-z0-9]+', '-').Trim('-')
-  @"
+    $catSlug = ($_.category.ToLower() -replace '[^a-z0-9]+', '-').Trim('-')
+    @"
         <article class="card reveal" data-category="$catSlug">
           <div class="card__media"><img src="$($_.image)" alt="$(Escape-Attr $_.imageAlt)" width="800" height="600" loading="lazy"></div>
           <div class="card__body">
@@ -906,7 +870,7 @@ $blogCards = ($content.blogPosts | ForEach-Object {
           </div>
         </article>
 "@
-}) -join "`n"
+  }) -join "`n"
 
 $blogBody = @"
 $(Build-PageHero "Journal & Resources" "Vastu & Architecture Journal" "Calm, practical guides answering common questions about Vastu principles, non-demolition remedies, and integrated design." @(@{label="Home";url="/"},@{label="Journal"}))
@@ -923,17 +887,17 @@ $(Build-PageHero "Journal & Resources" "Vastu & Architecture Journal" "Calm, pra
   </section>
 $(Build-FinalCta "Have a Specific Vastu or Design Question?" "Send us your question directly — we respond calmly and clearly without jargon." "Namaste Shivam Vastu, I read your journal and have a question about my home.")
 "@
-Render-Page "/blog/" "Vastu Tips & Architecture Resources Blog | Shivam Vastu" "Practical Vastu Shastra tips, non-demolition remedies guide, and architectural insights written calmly by Shivam Vastu." $blogBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Blog";url="/blog/"})) "Namaste Shivam Vastu, I have a question after reading your journal." "/assets/images/project-interior.jpg"
+Render-Page "/blog/" "Vastu Tips & Architecture Resources Blog | Shivam Vastu" "Practical Vastu Shastra tips, non-demolition remedies guide, and architectural insights written calmly by Shivam Vastu." $blogBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Blog"; url = "/blog/" })) "Namaste Shivam Vastu, I have a question after reading your journal." "/assets/images/project-interior.jpg"
 
 foreach ($post in $content.blogPosts) {
   $secHtml = ($post.sections | ForEach-Object { "<h2>$(Escape-Html $_.heading)</h2><p>$(Escape-Html $_.body)</p>" }) -join "`n      "
   $articleLd = ([ordered]@{
-    "@context" = "https://schema.org"; "@type" = "BlogPosting"
-    "headline" = $post.title; "description" = $post.metaDescription; "datePublished" = $post.date
-    "image" = "$SiteUrl$($post.image)"
-    "author" = [ordered]@{ "@type" = "Organization"; "name" = "Shivam Vastu" }
-    "publisher" = [ordered]@{ "@type" = "Organization"; "name" = "Shivam Vastu" }
-  } | ConvertTo-Json -Depth 5 -Compress)
+      "@context" = "https://schema.org"; "@type" = "BlogPosting"
+      "headline" = $post.title; "description" = $post.metaDescription; "datePublished" = $post.date
+      "image" = "$SiteUrl$($post.image)"
+      "author" = [ordered]@{ "@type" = "Organization"; "name" = "Shivam Vastu" }
+      "publisher" = [ordered]@{ "@type" = "Organization"; "name" = "Shivam Vastu" }
+    } | ConvertTo-Json -Depth 5 -Compress)
 
   $postBody = @"
 $(Build-PageHero $post.category $post.title "$($post.date) · $($post.readTime)" @(@{label="Home";url="/"},@{label="Journal";url="/blog/"},@{label=$post.title}))
@@ -955,18 +919,19 @@ $(Build-PageHero $post.category $post.title "$($post.date) · $($post.readTime)"
 # 7. ABOUT (/about/) — Real 40-Year Vedic Legacy + Principal Portrait Slots
 # ==========================================================================
 $credCards = ($cfg.founder.credentials | ForEach-Object {
-  "<div class=`"step-card`"><span class=`"card__tag`">$(Escape-Html $_.label)</span><p style=`"font-weight:600;color:var(--sv-maroon-900);margin:0;font-size:0.93rem;`">$(Escape-Html $_.value)</p></div>"
-}) -join "`n        "
+    "<div class=`"step-card`"><span class=`"card__tag`">$(Escape-Html $_.label)</span><p style=`"font-weight:600;color:var(--sv-maroon-900);margin:0;font-size:0.93rem;`">$(Escape-Html $_.value)</p></div>"
+  }) -join "`n        "
 
 $teamCards = ($cfg.team | ForEach-Object {
-  $photoRel = ($_.photo.TrimStart('/')) -replace '/', '\'
-  $photoExists = Test-Path (Join-Path $Root $photoRel)
-  $portraitInner = if ($photoExists) {
-    "<img src=`"$($_.photo)`" alt=`"Portrait of $(Escape-Attr $_.name), $(Escape-Attr $_.role)`" width=`"400`" height=`"500`" loading=`"lazy`">"
-  } else {
-    "<div class=`"profile-card__placeholder`"><svg width=`"44`" height=`"44`" viewBox=`"0 0 24 24`" fill=`"none`" stroke=`"#EFD99A`" stroke-width=`"1.3`" aria-hidden=`"true`"><circle cx=`"12`" cy=`"8`" r=`"4`"/><path d=`"M4 20c1.5-4 14.5-4 16 0`"/></svg><span class=`"profile-card__initials`">$(Escape-Html $_.initials)</span><span class=`"profile-card__hint`">Photo Slot<br><code>$(Escape-Html ($_.photo.TrimStart('/')))</code></span></div>"
-  }
-  @"
+    $photoRel = ($_.photo.TrimStart('/')) -replace '/', '\'
+    $photoExists = Test-Path (Join-Path $Root $photoRel)
+    $portraitInner = if ($photoExists) {
+      "<img src=`"$($_.photo)`" alt=`"Portrait of $(Escape-Attr $_.name), $(Escape-Attr $_.role)`" width=`"400`" height=`"500`" loading=`"lazy`">"
+    }
+    else {
+      "<div class=`"profile-card__placeholder`"><svg width=`"44`" height=`"44`" viewBox=`"0 0 24 24`" fill=`"none`" stroke=`"#EFD99A`" stroke-width=`"1.3`" aria-hidden=`"true`"><circle cx=`"12`" cy=`"8`" r=`"4`"/><path d=`"M4 20c1.5-4 14.5-4 16 0`"/></svg><span class=`"profile-card__initials`">$(Escape-Html $_.initials)</span><span class=`"profile-card__hint`">Photo Slot<br><code>$(Escape-Html ($_.photo.TrimStart('/')))</code></span></div>"
+    }
+    @"
         <article class="profile-card reveal">
           <div class="arch-frame profile-card__frame"><div class="arch-frame__inner profile-card__portrait">$portraitInner</div></div>
           <span class="card__tag">$(Escape-Html $_.role)</span>
@@ -975,7 +940,7 @@ $teamCards = ($cfg.team | ForEach-Object {
           <p style="color:var(--text-secondary);margin:0;max-width:420px;font-size:0.93rem;">$(Escape-Html $_.summary)</p>
         </article>
 "@
-}) -join "`n"
+  }) -join "`n"
 
 $bioHtml = ($cfg.founder.bioParagraphs | ForEach-Object { "<p style=`"color:var(--text-secondary);`">$(Escape-Html $_)</p>" }) -join "`n          "
 
@@ -1018,7 +983,7 @@ $(Build-PageHero "About Us" "Crafted with Integrity" "A family legacy of Vedic k
   </section>
 $(Build-FinalCta "Work Directly with Vishwesh & Vagishwari Muley" "Every floor plan and consultation receives calm, personal attention from our Hirawadi, Nashik studio." "Namaste Shivam Vastu, I would like to connect with Vishwesh Muley and Vagishwari Muley.")
 "@
-Render-Page "/about/" "About Shivam Vastu | Vishwesh Muley & Vagishwari Muley | Nashik" "Rooted in 40+ years of Vedic heritage through Shri Mukund Vijayrao Muley, Shivam Vastu unites Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch) in Nashik." $aboutBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="About";url="/about/"})) "Namaste Shivam Vastu, I would like to learn more about your studio in Hirawadi, Nashik." "/assets/images/shivam-vastu-logo.jpg"
+Render-Page "/about/" "About Shivam Vastu | Vishwesh Muley & Vagishwari Muley | Nashik" "Rooted in 40+ years of Vedic heritage through Shri Mukund Vijayrao Muley, Shivam Vastu unites Vastutadnya Vishwesh Muley and Architect Vagishwari Muley (B.Arch) in Nashik." $aboutBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "About"; url = "/about/" })) "Namaste Shivam Vastu, I would like to learn more about your studio in Hirawadi, Nashik." "/assets/images/shivam-vastu-logo.jpg"
 
 # ==========================================================================
 # 8. CONTACT (/contact/) — ARCODE INTERIOR Split Card + Validated Form
@@ -1028,7 +993,8 @@ $svcOptions = ($cfg.form.serviceOptions | ForEach-Object { "<option value=`"$(Es
 $cityListInline = ($cities | ForEach-Object { "<a class=`"city-pill`" href=`"/vastu-consultant-in/$($_.slug)/`"><span class=`"city-pill__name`">$(Escape-Html $_.name)</span><span class=`"city-pill__state`">$(Escape-Html $_.state)</span></a>" }) -join "`n        "
 $mapContent = if ($cfg.contact.mapEmbedUrl) {
   "<iframe src=`"$(Escape-Attr $cfg.contact.mapEmbedUrl)`" title=`"Shivam Vastu Studio Map`" loading=`"lazy`" allowfullscreen></iframe>"
-} else {
+}
+else {
   "<h3 style=`"color:var(--sv-maroon-900);margin-bottom:0.5rem;`">Studio Map Embed Placeholder</h3><p style=`"max-width:420px;margin:0;`">$(Escape-Html $cfg.contact.mapNote)</p>"
 }
 $contactWaHref = Build-WaHref $cfg.contact.whatsappDefaultMessage
@@ -1101,7 +1067,7 @@ $(Build-PageHero "Get in Touch" "Book Your Consultation" "Reach our Hirawadi, Na
     </div>
   </section>
 "@
-Render-Page "/contact/" "Contact Shivam Vastu | Hirawadi, Nashik | Mumbai & Pune" "Contact Shivam Vastu (+91 93265 93788, contact@shivamvastu.com) in Hirawadi, Nashik for Vastu Shastra consultations, B.Arch design, and online floor plan reviews." $contactBody (Build-BreadcrumbLd @(@{label="Home";url="/"},@{label="Contact";url="/contact/"})) $cfg.contact.whatsappDefaultMessage "/assets/images/service-vastu.jpg"
+Render-Page "/contact/" "Contact Shivam Vastu | Hirawadi, Nashik | Mumbai & Pune" "Contact Shivam Vastu (+91 93265 93788, contact@shivamvastu.com) in Hirawadi, Nashik for Vastu Shastra consultations, B.Arch design, and online floor plan reviews." $contactBody (Build-BreadcrumbLd @(@{label = "Home"; url = "/" }, @{label = "Contact"; url = "/contact/" })) $cfg.contact.whatsappDefaultMessage "/assets/images/service-vastu.jpg"
 
 # ==========================================================================
 # 9. CITY LANDING PAGES (/vastu-consultant-in/<slug>/)
